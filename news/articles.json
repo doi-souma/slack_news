@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-11-30T08:22:12.687907+00:00",
+  "generated_at": "2026-12-01T16:04:22.418741+00:00",
   "articles": [
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し　メンテ明けないまま20年の歴史に幕",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003561/",
-      "summary": "システム老朽化のため27年3月29日にサービスを終了する予定だったが、不正アクセスの影響で約5カ月前倒しになった。",
-      "published": "2026/11/30 15:41",
+      "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
+      "summary": "米SpaceX傘下のSpaceXSIは、AIコーディングツール「Cursor」と「Grok Build」のブランドをGrok Buildに統一する。名称変更後もCursorの基本機能を維持し、新機能も追加する。",
+      "published": "2026/12/01 19:07",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "米国営業「数千ドル使ってほぼ成果なし」だった製麺会社　突破口はまさかの“全米ラーメン店デジタルマップ”",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003493/",
-      "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。この連載では、こうした企業のIT戦略をインタビューで深掘りする。麺や食材の製造・販売を手掛ける西山製麺（札幌市）を取り上げる。",
-      "published": "2026/11/30 14:45",
+      "title": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める　SUUMOの打開策は“理想の家生成AI”",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
+      "summary": "リクルートが、生成AIで理想の住まいを約3分で描く無料アプリを提供開始。先行体験では、家づくりに対する夫婦間の温度差が縮まった事例もあった。開発者にサービスの狙いや技術面での工夫を聞いた。",
+      "published": "2026/12/01 11:51",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「RSA暗号がAIに破られた」うわさ拡散　平将明・元デジタル相、政府に「対応の準備を」",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
-      "summary": "「OpenAIやAnthropicといったAI研究所が、RSA暗号をはじめとした公開鍵暗号を効率的に破ることができるアルゴリズムを発見した」とのうわさをNatureが報道。平氏が引用ポストした。",
-      "published": "2026/11/30 14:19",
+      "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？　GMOペパボに聞いてみたけれど……",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
+      "summary": "「なぜ平文で保存していたのか」「2026年にあり得ない実装」といった声が出ている。",
+      "published": "2026/12/01 11:28",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
-      "summary": "開発環境のデータベースにコピーしていた過去の時点の本番環境のデータ漏えいした可能性がある。さらに、開発環境の管理用ページからクラウド上の本番環境を経由し、ZOZOの自社サーバ上のデータベースの一部にも不正アクセスされた。",
-      "published": "2026/11/30 12:22",
+      "title": "日本版DBS、システム開発し直し　改修断念、本格稼働は1年程度後ろ倒し　脆弱性受け",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
+      "summary": "子供と接する仕事に就く人の性犯罪歴を雇用主側が確認する「日本版DBS」制度のシステムに脆弱（ぜいじゃく）性が見つかった問題で、こども家庭庁は12月1日、新たにシステムを開発し直すと発表した。",
+      "published": "2026/12/01 11:15",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "マイナアプリに脆弱性　不正リンクからフィッシングサイトに誘導される恐れ　最新版に更新を",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003554/",
-      "summary": "ユーザーが不正なリンクをクリックすることで、任意のサイトへアクセスさせられる恐れがある。",
-      "published": "2026/11/30 12:21",
+      "title": "SES「エンジニアのミカタ」自己破産へ　Xで「経歴詐称」告発後、約2カ月で破綻",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
+      "summary": "同社はITエンジニアを顧客企業に常駐させるSES業者。「ITエンジニアの生涯所得を1億円UPさせる」「エンジニアへの還元率83％」を掲げ、エンジニアへの高還元を売りにしていた。",
+      "published": "2026/12/01 10:33",
       "image_url": ""
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "スペイン総選挙、右派勢力が勝利　サンチェス首相は敗北認める",
-      "url": "https://www.bbc.com/japanese/articles/cwvg27pnvn32o?at_medium=RSS&at_campaign=rss",
-      "summary": "スペインで29日、総選挙の投開票があり、ペドロ・サンチェス首相が率いる左派政権が敗れ、右派勢力が過半数を得ることが確実になった。今回の総選挙は、住宅危機に対処するために政権が提出した一連の措置をスペイン議会が否決したことを受け、サンチェス首相が10月、議会を解散して総選挙を前倒しすると発表したため行われた。",
-      "published": "2026/11/30 11:46",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed48/live/9aee7f20-ec56-11f1-b0e8-91520547503d.jpg"
+      "title": "金総書記、北京に到着　初の国賓訪問で習主席と会談へ",
+      "url": "https://www.bbc.com/japanese/articles/c3j4r1rd7xzro?at_medium=RSS&at_campaign=rss",
+      "summary": "北朝鮮の金総書記が、中国の習国家主席の招待を受け、専用列車で1日、北京に到着した。前夜、平壌を出発していた。両首脳は、今年2度目となる会談をもつと見込まれている。",
+      "published": "2026/12/01 16:02",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8d06/live/d1a285f0-ed4d-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "金正恩氏が中国を訪問予定　両国の国営メディア報じる",
-      "url": "https://www.bbc.com/japanese/articles/cmvg2v1epk01o?at_medium=RSS&at_campaign=rss",
-      "summary": "中国と北朝鮮両国の国営メディアは30日、北朝鮮の金正恩総書記が習近平・中国国家主席に招待されて近く中国を訪問する予定だと伝えた。両首脳が対面して会談するのは今年6月以来、今年2度目となる。具体的な日程や詳細は明らかにされていない。",
-      "published": "2026/11/30 12:49",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
+      "title": "フィリピンのドゥテルテ前大統領、人道に対する罪で無罪主張　ICCで初公判",
+      "url": "https://www.bbc.com/japanese/articles/cw80839ny9jyo?at_medium=RSS&at_campaign=rss",
+      "summary": "フィリピンでの麻薬撲滅キャンペーン中に多数の超法規的殺害に関わったとして、人道に対する罪に問われているロドリゴ・ドゥテルテ前大統領（81）は11月30日、国際刑事裁判所（ICC、オランダ・ハーグ）での初公判に出廷し、無罪を主張した。",
+      "published": "2026/12/01 13:11",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/86c4/live/cef5e2b0-ed30-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "スイス、厳格な武器輸出規制を緩和　国民投票で法改正支持",
-      "url": "https://www.bbc.com/japanese/articles/cr5y1pg2gx00o?at_medium=RSS&at_campaign=rss",
-      "summary": "歴史的に中立の立場を取るスイスで29日、武器輸出などをめぐる厳格な規制を緩和する法改正の是非を問う国民投票が行われ、賛成多数で可決された。",
-      "published": "2026/11/30 13:41",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg"
+      "title": "スペイン、右派勢力が連立協議へ　サンチェス首相は与党党首と議員を辞職",
+      "url": "https://www.bbc.com/japanese/articles/cmx28pjj940do?at_medium=RSS&at_campaign=rss",
+      "summary": "スペインのサンチェス首相は11月30日、前日に投開票が行われた総選挙で自身が率いる与党・社会労働党（PSOE）が敗北したことを受け、党首と議員を辞職すると発表した。一方、総選挙で勝利した右派勢力は、連立政権の樹立に向けた協議を開始する見通し。",
+      "published": "2026/12/01 12:16",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "イエメンのフーシ派、サウジアラビアのガス施設とジッダ港を攻撃",
-      "url": "https://www.bbc.com/japanese/articles/cqy7re55p12yo?at_medium=RSS&at_campaign=rss",
-      "summary": "イエメンの反政府勢力フーシ派は29日、サウジアラビアのジッダ港やガス施設などを攻撃したと発表した。",
-      "published": "2026/11/30 15:43",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
+      "title": "米政府、中国でのビジネスリスクについて警告",
+      "url": "https://www.bbc.com/japanese/articles/cj20q17xw11po?at_medium=RSS&at_campaign=rss",
+      "summary": "アメリカのトランプ政権は11月30日、中国で事業を行うリスクが高まっていると警告する、新たな勧告を出した。",
+      "published": "2026/12/01 14:18",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ネタニヤフ氏とアイゼンコット氏の連立協議、今後の交渉は予定されていないと報道",
-      "url": "https://www.bbc.com/japanese/articles/cwkgrkz9eyl2o?at_medium=RSS&at_campaign=rss",
-      "summary": "イスラエルのベンヤミン・ネタニヤフ暫定首相と、野党指導者がガディ・アイゼンコット氏は29日、10月末に行われた選挙によって生じた膠着（こうちゃく）状態を打開するための会談を行った。イスラエルの次期政権の座を争う両者の「大きな相違」を埋めるのが目的だったが、報道によると、それ以降の協議は予定されていない。",
-      "published": "2026/11/30 12:55",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+      "title": "【解説】スペインの選挙は欧州にとって何を意味するのか",
+      "url": "https://www.bbc.com/japanese/articles/cv0l37ynp49eo?at_medium=RSS&at_campaign=rss",
+      "summary": "ヨーロッパでは来年、フランス、ポーランド、イタリアで選挙が行われる。スペインに続き、他の国の有権者も右派政党を支持するようになれば、大陸の勢力図は大きく変わり得る。これは、そうした一連の選挙の第1弾となるかもしれない。",
+      "published": "2026/12/01 13:18",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "高市政権の少子化対策への3つの注文…これまでの失敗を踏まえて確実に盛り込むべきこととは | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/965917?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "2026年末の新たな人口総合戦略策定に向け､これまでの人口政策の課題が浮き彫りとなっています。止まらない人口減少､効果が限定的な少子化対策——今求められるのは\"適応\"か\"緩和\"か。現実に即した戦略の…",
-      "published": "2026/11/30 16:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/e/2/1200w/img_e2e0f1f0c8b1d90c78b106c84b60ad7988659.jpg?nextgen=false"
+      "title": "【「金利ある世界」で明暗】メガバンク絶好調の裏で信金・信組はなぜ苦しい？／減益・赤字…高まる「逆ザヤ」リスク／国債の「含み損」が拡大した理由／預金流出の深刻度／業態を超えた再編が新たな生き残り策に？ | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966468?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2024年3月にマイナス金利政策が終わり、金融機関の悲願だった「金利ある世界」が定着した。26年3月期は3メガバンクグループともに過去最高益を更新。地方銀行も全95行中、85行が増益を果たした。しか…",
+      "published": "2026/12/01 19:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/4/4/1200w/img_44daee8412604dd31a24d88eccbcda52258250.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "｢子どもが可哀想だよ！｣と画面に叫んだ…ABEMA｢この最低な夫婦の終わり｣で過熱する\"妻叩き\"の陰で見過ごされるもの | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966312?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "夫婦間の葛藤や育児の現実を赤裸々に描いたABEMAのリアリティーショー｢この最低な夫婦の終わり｣。登場する3組の夫婦たちの複雑な事情と生々しいやり取りはSNSでも大きな議論を呼んでいます。",
-      "published": "2026/11/30 15:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/9/1/1200w/img_912356abce93385f073f7dfe8f234f94126047.jpg?nextgen=false"
+      "title": "｢メイク121万円｣｢ビジュアルブランディング支援330万円｣…高市首相側→カエカへ1291万円で見えた\"政治の値付け\"の不透明 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966426?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "高市早苗首相側からスピーチ会社｢カエカ｣へ総額1291万円以上が支払われ､その代表が朝日新聞で首相会見を論評していたと発覚。SNSで大炎上が起きました。費用の根拠や､メディア側のガバナンス欠如も疑問…",
+      "published": "2026/12/01 18:50",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/2/7/1200w/img_276740dfd5794ef04319eae7e9d5ed51404856.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "不自由になるからこそおもしろい…老境の精神科医が説く｢年を取る＝衰えるだけ｣は\"半分正解で半分間違い\"の境地 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/965366?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "年齢を重ねるごとに｢もう若くない｣と感じてしまう瞬間は誰にでも訪れます。しかし本当に｢できないこと｣ばかりが増えているのでしょうか。同じ年齢でも､心のあり方や日々の過ごし方で人生の質は大きく変わりま…",
-      "published": "2026/11/30 12:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/4/7/1200w/img_47bfcf2d83d6673dbb3ada084039f000428458.jpg?nextgen=false"
+      "title": "《関羽･張飛･劉備が猫に》最強の武将･呂布の武器は猫じゃらし､悪の限りは｢レモン攻撃｣…漫画｢ねこねこ三国志｣第2話 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/965554?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "知識ゼロから楽しめる、猫でゆる〜く学べる三国志マンガ。2027年1月からテレビアニメ化が予定されている話題作『ねこねこ三国志』より、一部抜粋のうえお届けします。",
+      "published": "2026/12/01 12:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/f/e/1200w/img_fe6fd90d67d8c59d6d5d95e1caf850d521793.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "乃木坂46黒見明香の｢野球インタビュー炎上｣…野球ファンと乃木坂ファン､双方の\"正義\"が招いた不毛な代理戦争の顛末 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966294?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "乃木坂46･黒見明香のプロ野球表彰式でのインタビューが波紋を呼んでいます。不慣れな司会ぶりが炎上の火種となり､野球ファンとアイドルファンの間で激しい論争に発展。なぜ両者の怒りはこれほどまでに加熱した…",
-      "published": "2026/11/30 11:50",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/a/3/1200w/img_a3cecd966ed69655ca9d231c45eb6f9a231723.jpg?nextgen=false"
+      "title": "安い｢こま切れ肉｣格上げの裏ワザ､3cm角昆布1枚でうま味8倍…人気料理研究家が教える｢失敗しない豚汁｣Q&A | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966013?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "いつもの豚汁がもっとおいしくなる理由､知っていますか？　料理研究家･小田真規子さんの最新刊が今注目を集めています。一見シンプルな豚汁ですが､材料や工程に潜む科学的な工夫が､家庭の味わいをワンランクア…",
+      "published": "2026/12/01 11:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/d/9/1200w/img_d95dc58f3a93ae92943d41bc5555759c988949.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "小島瑠璃子の朝食ビジネスに｢2900円は高すぎ｣｢衛生面が不安｣指摘殺到…イメージ回復の壁と本人が語った\"後悔\" | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966265?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "かつて｢こじるり無双｣と称された小島瑠璃子さんが朝食専門店を開業しました。しかし価格や衛生面を巡りネット上で厳しい声が噴出しています。",
-      "published": "2026/11/30 11:50",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/1/6/1200w/img_167396634914893cd6aa4962cef100f9118268.jpg?nextgen=false"
+      "title": "日本が｢過去最大規模｣のODAを注ぎ込んだバングラデシュのエネルギー開発拠点｢マタバリ｣の光と影 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966295?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日本が巨額のODAで推進するバングラデシュ南東部の開発。一時は電力不足を救った石炭火力やLNG施設の建設は､地域社会や環境に大きな影響をもたらしています。なぜ今LNGなのか､そして成長と課題が交錯す…",
+      "published": "2026/12/01 10:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/5/4/1200w/img_541f0d1097a9addcfe2a106e6019434d915784.jpg?nextgen=false"
     }
   ]
 }
