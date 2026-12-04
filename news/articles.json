@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-02T21:37:43.137904+00:00",
+  "generated_at": "2026-12-04T01:04:52.147399+00:00",
   "articles": [
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "Sakana AIのAIチャットがスマホアプリに　無料で利用可能、有料プランも予定",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
-      "summary": "Sakana AIは12月2日、公式のAIチャットアプリ「Sakana AIアプリ」をApp StoreとGoogle Playで公開した。Web版の「Sakana Chat」と同じ機能を備え、日本や米国など8カ国・地域で利用できる。ダウンロードと現在の機能は無料で、今後は有料プランも提供する予定。",
-      "published": "2026/12/03 00:12",
+      "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
+      "summary": "米ボストン大学とボストン・コンサルティング・グループ（BCG）に所属する研究者らが発表した論文「Putting AI on the Org Chart: Evidence on Delegation and Accountability」は、AIを道具ではなく社員と呼ぶことが、管理職の行動をどう変えるかを検証した研究報告だ。",
+      "published": "2026/12/04 08:00",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動　第1弾はトレカの価値を調べるツールなど",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003654/",
-      "summary": "メルカリは12月2日、AIを使って開発した新サービスをいち早く公開する場「mercari0」（メルカリゼロ）を立ち上げたと発表した。第1弾として、トレーディングカードの価値や損益を確認できる「T by mercari0」と、AIが商品を提案する「Q by mercari0」のβ版の提供を始めた",
-      "published": "2026/12/02 23:59",
+      "title": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト　主要5モデルのミス再発率は最大3割",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
+      "summary": "米テキサスA&M大学に所属する研究者らが発表した論文「Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)」は、実際に報告されたAIエージェントのセキュリティ事故をオフライン環境で再現し、報告で原因とされた要因が本当に被害を引き起こすのか、どの防御策が有効かを検証した研究報告だ。",
+      "published": "2026/12/04 08:00",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最高裁が初判断",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
-      "summary": "捜査機関が裁判所の令状に基づき、電子データの提出を命じる「電磁的記録提供命令」を巡り、最高裁第1小法廷は、提供側にスマートフォンのロック解除のみを求めた運用は「違法」とする決定を出した。",
-      "published": "2026/12/02 17:38",
+      "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める　トランプ大統領はSNSで擁護",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
+      "summary": "NVIDIAのジェンスン・フアンCEOは12月3日、米上院銀行委員会の公聴会で証言し、自社製AI半導体を搭載したコンピュータが中国へ密輸されているとの認識を公に認めた。超党派の議員から厳しい追及を受ける一方、トランプ大統領はSNSでフアン氏を「ベーブ・ルース」と称賛し擁護した。",
+      "published": "2026/12/04 07:48",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
-      "summary": "秘匿性の高い通信アプリを使ってクレジットカード情報などを公開し売買したとして、京都府警は12月2日、不正アクセス禁止法違反の疑いで高校生の少年（16）＝京都府精華町＝を逮捕した。",
-      "published": "2026/12/02 17:20",
+      "title": "カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
+      "summary": "動画生成AI「Kling 4.0」は、プロンプトで指示するだけでなく、AIアシスタントと“壁打ち”しながら映像を詰めていけるようになった。カット割りやアングルの指定、日本語のリップシンクはどこまで通用するのか。筆者自身の声を登録して、トーク動画の生成にも挑んでみた。一発生成の完成度の先に見えてきたのは、映像制作の“やり方”そのものへの問いだった。",
+      "published": "2026/12/03 19:00",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003645/",
-      "summary": "HENNGEは出社1日あたりの手当を、導入時の5倍となる5000円まで引き上げた。義務化せず手当で出社を促す理由や出社率の変化、新宿への本社移転の狙いを同社に聞いた。",
-      "published": "2026/12/02 17:00",
+      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。",
+      "published": "2026/12/03 17:34",
       "image_url": ""
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "「世界で最も偉大な投資家」バフェット氏が死去　財産寄付を誓った米富豪",
-      "url": "https://www.bbc.com/japanese/articles/ckedqx2j34qjo?at_medium=RSS&at_campaign=rss",
-      "summary": "アメリカの著名投資家ウォーレン・バフェット氏が1日、死去した。96歳だった。富豪、実業家、慈善家で、世界一の金もうけの達人と呼ばれた。",
-      "published": "2026/12/02 11:44",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fba7/live/652ece20-edf6-11f1-99a1-253766e7ad8b.jpg"
+      "title": "ロシアがウクライナ各地を攻撃、25人死亡と　ドイツ大使館も損傷",
+      "url": "https://www.bbc.com/japanese/articles/cm98xjydrx1go?at_medium=RSS&at_campaign=rss",
+      "summary": "ウクライナ各地で2日、ロシアによるドローン攻撃があり、少なくとも25人が死亡した。ウクライナ当局が明らかにした。この日の攻撃で、首都キーウにあるドイツ大使館も被害を受けた。",
+      "published": "2026/12/03 14:40",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "イギリスの名優サー・マイケル・ケインが死去、93歳　100本以上の映画に出演",
-      "url": "https://www.bbc.com/japanese/articles/crp3e9lwklq5o?at_medium=RSS&at_campaign=rss",
-      "summary": "イギリスの名優サー・マイケル・ケインが1日、93歳で死去した。代理人が発表した。70年近いキャリアの中でイギリス映画界を象徴する存在となり、「ミニミニ大作戦」、「アルフィー」、「バットマン ビギンズ」など100本を超える作品に出演した。米アカデミー賞の助演男優賞は2回、受賞した。",
-      "published": "2026/12/02 14:11",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae6a/live/9fa32a70-edff-11f1-99a1-253766e7ad8b.jpg"
+      "title": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告",
+      "url": "https://www.bbc.com/japanese/articles/crn4k2982nypo?at_medium=RSS&at_campaign=rss",
+      "summary": "アメリカのマルコ・ルビオ国務長官は2日、ロシアによるウクライナ侵攻がウクライナ以外の国に「転移」する危険があると警告した。北大西洋条約機構（NATO）外相会合に先だち、ドローンの使用増加や紛争に直接関与していない国々への攻撃が増えていると懸念を示した。",
+      "published": "2026/12/03 16:04",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/134b/live/7679d130-eecc-11f1-8d4e-ffed076c9ee5.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ドゥテルテ前大統領の弁護団、暗殺部隊は「民間伝承」とICCで主張",
-      "url": "https://www.bbc.com/japanese/articles/cmd91zy9y2w2o?at_medium=RSS&at_campaign=rss",
-      "summary": "国際刑事裁判所（ICC、オランダ・ハーグ）で始まったフィリピン前大統領のドゥテルテ被告（81）に対する人道に対する罪での裁判で、弁護団は1日、被告の下で暗殺部隊が活動していたとの見立ては的外れだと主張した。",
-      "published": "2026/12/02 17:22",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea0a/live/8520bf40-ed92-11f1-a094-5fdc692f3e33.jpg"
+      "title": "ノーベル平和賞委員長、「異例」の再任なし　任期満了で年末退任",
+      "url": "https://www.bbc.com/japanese/articles/c6vg2px2580ro?at_medium=RSS&at_campaign=rss",
+      "summary": "ノルウェーの与党・労働党は2日、ノーベル平和賞の選考を担うノルウェー・ノーベル委員会のヨルゲン・バトネ・フリードネス委員長を再任しないことを決定した。フリードネス氏は年末に任期満了で退任することとなる。委員長が再任されないのは異例。",
+      "published": "2026/12/03 16:34",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f8fe/live/a7702510-eeb2-11f1-b6db-b10e6944dbb6.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "金総書記の中国訪問、習国家主席は「揺るぎない支持」を表明",
-      "url": "https://www.bbc.com/japanese/articles/cmewvjdp5n1wo?at_medium=RSS&at_campaign=rss",
-      "summary": "北朝鮮の金正恩（キム・ジョンウン）総書記は1日、中国を公式訪問し、北京で習近平国家主席と会談した。金総書記は、中国を自国にとって「最も信頼できる」、「頼りになる」隣国だと称賛した。習国家主席は、「北朝鮮における社会主義事業の指導において、金正恩総書記に対する我々の揺るぎない支持は変わらない」と強調した。",
-      "published": "2026/12/02 10:14",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56a0/live/d97161e0-edeb-11f1-8390-61e7b2f404a4.jpg"
+      "title": "パラグアイの前ファーストレディ、資金洗浄罪などで訴追",
+      "url": "https://www.bbc.com/japanese/articles/cwkgmlgz60jdo?at_medium=RSS&at_campaign=rss",
+      "summary": "パラグアイで11月に大手デジタル銀行「ウエノバンク」が破綻し、取り付け騒ぎが起きた問題に関連し、捜査当局は2日、前ファーストレディのレティシア・オカンポス被告を資金洗浄と不正蓄財の罪で訴追した。裁判所は被告の自宅軟禁を命じた。夫のサンティアゴ・ペニャ前大統領はすでに罷免され、背任などの罪で起訴されている。夫妻は共に、不正行為を否定している。",
+      "published": "2026/12/03 12:05",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ヨルダン川西岸の2教会に放火、イスラエル過激派か　米大使は「忌まわしい行為」と非難",
-      "url": "https://www.bbc.com/japanese/articles/c6y0xpqnd27lo?at_medium=RSS&at_campaign=rss",
-      "summary": "イスラエルが占領するパレスチナ・ヨルダン川西岸地区で1日、パレスチナの教会2棟が放火され、うち1棟は甚大な被害を受けた。目撃者らは、イスラエルの過激派が火を放ったとしている。",
-      "published": "2026/12/02 14:54",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg"
+      "title": "エヌビディアのフアンCEOは「わざと見ていない」印象だと共和党議員、ホワイトハウスとの密接な関係も明らかに",
+      "url": "https://www.bbc.com/japanese/articles/cq39gpgw2kdpo?at_medium=RSS&at_campaign=rss",
+      "summary": "米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）は1日、米連邦議会の委員会に出席し、長時間の質問を受けた。質問を行った共和党議員らは、フアンCEOが質問をはぐらかし、時には信頼性に欠ける印象を与えたと述べた。",
+      "published": "2026/12/03 14:15",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "小島瑠璃子の朝食専門店｢満席なし｣で話題も…｢牛宮城の二の舞｣｢ブランディングの失敗｣と決めつけるのも早計なワケ | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966498?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "小島瑠璃子さんがプロデュースしたことで話題を集める東京･恵比寿の朝食店『茶と食 雫香』。ビジネスの狙いはどこにあるのでしょうか。",
-      "published": "2026/12/03 06:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/f/8/1200w/img_f846c831b0a128dcd8280b02703bc44484300.jpg?nextgen=false"
+      "title": "《気づいた人はわずか23％》｢あの失敗､笑われてるかも｣は自意識過剰だった コーネル大が解明した\"他人の視線\"の残酷な真実 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/964282?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "些細な失敗への不安――私たちは日々｢小さな悩み｣に振り回されています。しかし､悩みやすさは性格や能力ではなく､日々の選択や思考の習慣によるもの。多くの研究実例をもとに､今日から実践できる\"悩まない人…",
+      "published": "2026/12/04 09:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/5/1/1200w/img_51de4c4493a9845ac3653b7354f03815118167.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "｢朝食2900円は高い｣｢不衛生｣の声…小島瑠璃子の新店でプロが本当に危惧する\"母のレシピ\"の難しさ | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966483?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "タレントの小島瑠璃子さんがプロデュースした朝食専門店｢茶と食 雫香｣。価格や衛生面に賛否が集まる中､小島さんの熱意や物語性､芸能人経営店の難しさに迫ります。｢母のレシピ｣に込めた想いは､果たしてリピ…",
-      "published": "2026/12/03 06:15",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/7/4/1200w/img_74bf67d1dba5fce573b24fcf48501d11102169.jpg?nextgen=false"
+      "title": "｢私の中には少女もいれば老婆もいる｣80代･阿木燿子さんが義父介護と宇崎竜童さんとの暮らしで見つけた\"自分の広げ方\" | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966136?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "引っ込み思案だった阿木燿子さんは､宇崎竜童さんとの出会いをきっかけに作詞家の道へ。夫婦が役割に縛られず互いの可能性を認め合う理由や､認知症の義父が忘れなかった言葉とは――80代になった今も新しい自分…",
+      "published": "2026/12/04 08:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/8/1/1200w/img_81fc380e87ad0d24d51ad84c4904aa60284730.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "\"中国依存\"が裏目に出た東南アジアのAIデータセンター　リモートアクセスを阻止するアメリカの規制強化が直撃 | ビジネス | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966454?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "急成長を謳歌してきた東南アジアのデータセンター･ビジネスに激震が走っています。アメリカ政府が自国製の先端AI半導体への中国企業によるリモートアクセスを規制したのにともない､計算能力を中国企業に貸し出…",
-      "published": "2026/12/03 06:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/e/d/1200w/img_ed9570fc3105b95d6e2be429635a917d354999.jpg?nextgen=false"
+      "title": "認知症の前段階《認知症グレーゾーン》の母親が｢帰りは何時になるの？｣と娘に何度でも聞いてくる\"切ない胸の内\" | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/965178?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "認知症はある日突然発症するのではなく､その前段階として｢グレーゾーン｣＝軽度認知障害（MCI）が必ず存在します。実は高齢者の約3人に1人がこの段階か認知症。もの忘れは老化？　それともグレーゾーン？　…",
+      "published": "2026/12/04 08:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/4/a/1200w/img_4ad74b6025519a0339a1ce5ee44a776d224800.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "損害保険トップに聞く　三井住友海上火災 海山裕社長｢合併後に目指す姿は､『誠実で､しなやかで､強い会社』｣ | ビジネス | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966398?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "2027年にあいおいニッセイ同和損保との合併を控える三井住友海上。両社の強みをどう掛け合わせ､30年度までに1500億円規模のコスト削減をどう進めるのか。異なる企業文化の融合策も含め､海山裕社長に聞…",
-      "published": "2026/12/03 06:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/9/1/1200w/img_91a1ffc906aa232550a80bd5e291688661037.jpg?nextgen=false"
+      "title": "まるでヨーロッパの小さな村《麻布台ヒルズ クリスマスマーケット》で\"絶品のグルメ\"とクリスマス雑貨を満喫 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/965986?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "11月下旬から開催中の『麻布台ヒルズ クリスマスマーケット』。今年の見どころとは？現地に足を運びました。",
+      "published": "2026/12/04 07:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/b/0/1200w/img_b03bd14e76e109f7b6d9aed92addad9d708695.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "成田から往復5.2万円で行ける『VIVANTの国』135カ国を旅した50代旅好き男が8度目の訪問で気づいた\"想定外の変化\" | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966330?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "圧倒的なスケールの自然と伝統文化を堪能できる国､モンゴル。『VIVANT』のロケ地としても話題の大草原で､国民的祭典｢ナーダム｣を間近に体験した旅の記録からは､躍動する馬､熱気あふれる市街地､そして…",
-      "published": "2026/12/03 06:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/f/7/1200w/img_f76a98759514e261c402af897a30e7ec571673.jpg?nextgen=false"
+      "title": "朝日新聞を定年退職後にスペインで豆腐屋になった元記者が｢コロナ禍2000日｣の記録を自費出版する理由 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966437?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "コロナ禍の2000日間を克明に記録し続けた外岡秀俊さんの遺志を､バルセロナで豆腐店を営んだ元記者･清水建宇さんが受け継ぎ､一冊の本が誕生しました。",
+      "published": "2026/12/04 07:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/d/5/1200w/img_d5d8273a1df28fa0a5fc675c181b222a466743.jpg?nextgen=false"
     }
   ]
 }
