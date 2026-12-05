@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-04T01:04:52.147399+00:00",
+  "generated_at": "2026-12-05T07:46:00.635020+00:00",
   "articles": [
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
-      "summary": "米ボストン大学とボストン・コンサルティング・グループ（BCG）に所属する研究者らが発表した論文「Putting AI on the Org Chart: Evidence on Delegation and Accountability」は、AIを道具ではなく社員と呼ぶことが、管理職の行動をどう変えるかを検証した研究報告だ。",
-      "published": "2026/12/04 08:00",
+      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+      "summary": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。",
+      "published": "2026/12/05 09:29",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト　主要5モデルのミス再発率は最大3割",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
-      "summary": "米テキサスA&M大学に所属する研究者らが発表した論文「Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)」は、実際に報告されたAIエージェントのセキュリティ事故をオフライン環境で再現し、報告で原因とされた要因が本当に被害を引き起こすのか、どの防御策が有効かを検証した研究報告だ。",
-      "published": "2026/12/04 08:00",
+      "title": "ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+      "summary": "ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。",
+      "published": "2026/12/04 20:17",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める　トランプ大統領はSNSで擁護",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
-      "summary": "NVIDIAのジェンスン・フアンCEOは12月3日、米上院銀行委員会の公聴会で証言し、自社製AI半導体を搭載したコンピュータが中国へ密輸されているとの認識を公に認めた。超党派の議員から厳しい追及を受ける一方、トランプ大統領はSNSでフアン氏を「ベーブ・ルース」と称賛し擁護した。",
-      "published": "2026/12/04 07:48",
+      "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+      "summary": "楽天証券は12月4日、顧客情報の漏えいに関する第3報で、預り資産に被害が出た場合に補償を検討するとした。一律の見舞金を支払うかどうかは、現時点で決まっていないという。",
+      "published": "2026/12/04 18:48",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
-      "summary": "動画生成AI「Kling 4.0」は、プロンプトで指示するだけでなく、AIアシスタントと“壁打ち”しながら映像を詰めていけるようになった。カット割りやアングルの指定、日本語のリップシンクはどこまで通用するのか。筆者自身の声を登録して、トーク動画の生成にも挑んでみた。一発生成の完成度の先に見えてきたのは、映像制作の“やり方”そのものへの問いだった。",
-      "published": "2026/12/03 19:00",
+      "title": "109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
+      "summary": "公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館する。",
+      "published": "2026/12/04 18:41",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
-      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。",
-      "published": "2026/12/03 17:34",
+      "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+      "summary": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。",
+      "published": "2026/12/04 18:19",
       "image_url": ""
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ロシアがウクライナ各地を攻撃、25人死亡と　ドイツ大使館も損傷",
-      "url": "https://www.bbc.com/japanese/articles/cm98xjydrx1go?at_medium=RSS&at_campaign=rss",
-      "summary": "ウクライナ各地で2日、ロシアによるドローン攻撃があり、少なくとも25人が死亡した。ウクライナ当局が明らかにした。この日の攻撃で、首都キーウにあるドイツ大使館も被害を受けた。",
-      "published": "2026/12/03 14:40",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
+      "title": "米地裁、トランプ氏の元補佐官ボルトン氏に禁錮6カ月　機密を不法保持",
+      "url": "https://www.bbc.com/japanese/articles/cv62pg4l865jo?at_medium=RSS&at_campaign=rss",
+      "summary": "トランプ前大統領の元国家安全保障担当補佐官が、高官とのブリーフィングや会合の内容を記した日記を家族と共有したとして、懲役6ヶ月の判決を受けた。",
+      "published": "2026/12/05 12:38",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fde5/live/0b3efec0-f04a-11f1-bed3-2d0872bd16be.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告",
-      "url": "https://www.bbc.com/japanese/articles/crn4k2982nypo?at_medium=RSS&at_campaign=rss",
-      "summary": "アメリカのマルコ・ルビオ国務長官は2日、ロシアによるウクライナ侵攻がウクライナ以外の国に「転移」する危険があると警告した。北大西洋条約機構（NATO）外相会合に先だち、ドローンの使用増加や紛争に直接関与していない国々への攻撃が増えていると懸念を示した。",
-      "published": "2026/12/03 16:04",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/134b/live/7679d130-eecc-11f1-8d4e-ffed076c9ee5.jpg"
+      "title": "ロシアの核開発施設で爆発、職員5人死亡　放射線量は正常と当局",
+      "url": "https://www.bbc.com/japanese/articles/c6vg2jr7e40no?at_medium=RSS&at_campaign=rss",
+      "summary": "緊急対応当局は、核兵器開発研究施設での事故後、「脅威はない」と述べている。",
+      "published": "2026/12/05 13:16",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ノーベル平和賞委員長、「異例」の再任なし　任期満了で年末退任",
-      "url": "https://www.bbc.com/japanese/articles/c6vg2px2580ro?at_medium=RSS&at_campaign=rss",
-      "summary": "ノルウェーの与党・労働党は2日、ノーベル平和賞の選考を担うノルウェー・ノーベル委員会のヨルゲン・バトネ・フリードネス委員長を再任しないことを決定した。フリードネス氏は年末に任期満了で退任することとなる。委員長が再任されないのは異例。",
-      "published": "2026/12/03 16:34",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f8fe/live/a7702510-eeb2-11f1-b6db-b10e6944dbb6.jpg"
+      "title": "米最高裁、米軍基地乱射の死刑囚の刑執行を差し止めない判断",
+      "url": "https://www.bbc.com/japanese/articles/crvg25we46e2o?at_medium=RSS&at_campaign=rss",
+      "summary": "米連邦最高裁判所は4日、2009年に米軍基地で銃を乱射して13人を殺害し、殺人罪などで死刑判決を受けた元軍医の銃殺刑について、執行を差し止めないと判断を下した。これを受けて、陸軍は死刑囚を5日午後（日本時間6日早朝）に処刑する見通し。",
+      "published": "2026/12/05 10:51",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02a3/live/8efc0be0-c8b3-11f1-9a39-31b474234113.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "パラグアイの前ファーストレディ、資金洗浄罪などで訴追",
-      "url": "https://www.bbc.com/japanese/articles/cwkgmlgz60jdo?at_medium=RSS&at_campaign=rss",
-      "summary": "パラグアイで11月に大手デジタル銀行「ウエノバンク」が破綻し、取り付け騒ぎが起きた問題に関連し、捜査当局は2日、前ファーストレディのレティシア・オカンポス被告を資金洗浄と不正蓄財の罪で訴追した。裁判所は被告の自宅軟禁を命じた。夫のサンティアゴ・ペニャ前大統領はすでに罷免され、背任などの罪で起訴されている。夫妻は共に、不正行為を否定している。",
-      "published": "2026/12/03 12:05",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg"
+      "title": "英仏、両国首脳の偽の電話記録めぐるロシアの主張を一蹴　「最低を更新」",
+      "url": "https://www.bbc.com/japanese/articles/cr1ew9lwe1ngo?at_medium=RSS&at_campaign=rss",
+      "summary": "英仏の両首脳の電話会談が流出したとロシアが主張している問題について、英仏両国は4日、ロシア外務省が両国の大使を外務省に呼び出したことに対し、共同で非難声明を発表した。両政府はロシア政府の行動について、「クレムリン（ロシア大統領府）による最低の行動が更新された」と呼び、「粗雑な偽情報工作」だと呼んだ。",
+      "published": "2026/12/05 14:02",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "エヌビディアのフアンCEOは「わざと見ていない」印象だと共和党議員、ホワイトハウスとの密接な関係も明らかに",
-      "url": "https://www.bbc.com/japanese/articles/cq39gpgw2kdpo?at_medium=RSS&at_campaign=rss",
-      "summary": "米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）は1日、米連邦議会の委員会に出席し、長時間の質問を受けた。質問を行った共和党議員らは、フアンCEOが質問をはぐらかし、時には信頼性に欠ける印象を与えたと述べた。",
-      "published": "2026/12/03 14:15",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
+      "title": "英仏首脳の偽の電話記録、日本語で浮上　ロシアはなぜ大ごとにしているのか",
+      "url": "https://www.bbc.com/japanese/articles/c6qx5ylyv0g5o?at_medium=RSS&at_campaign=rss",
+      "summary": "ウクライナでの戦争をめぐって、イギリスのバーナム首相とフランスのマクロン大統領が電話で協議した際の記録とされる日本語の文書がインターネットで浮上し、物議を醸している。英仏両国は偽物だとして取り合っていないが、ロシアは本物だとし、その中身に強く反発している。",
+      "published": "2026/12/05 11:47",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d280/live/f6a83770-ef44-11f1-ac9e-c777e43aa98b.png"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "《気づいた人はわずか23％》｢あの失敗､笑われてるかも｣は自意識過剰だった コーネル大が解明した\"他人の視線\"の残酷な真実 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/964282?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "些細な失敗への不安――私たちは日々｢小さな悩み｣に振り回されています。しかし､悩みやすさは性格や能力ではなく､日々の選択や思考の習慣によるもの。多くの研究実例をもとに､今日から実践できる\"悩まない人…",
-      "published": "2026/12/04 09:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/5/1/1200w/img_51de4c4493a9845ac3653b7354f03815118167.jpg?nextgen=false"
+      "title": "見果てぬ｢通貨改革｣の夢…大蔵次官OBの執念､最後の挑戦だった自自公合意　デノミの幻影⑥ | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966607?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "戦後から繰り返し浮上しては消えた通貨単位変更｢デノミ｣。円の国際的威信や経済再建を夢見て多くの政治家が挑みましたが､実現には至りませんでした。なぜ幻に終わったのか､その舞台裏と今後の可能性をひもとき…",
+      "published": "2026/12/05 16:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/5/0/1200w/img_5071cad3e12567f1c9ea64120eac7eb7243227.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "｢私の中には少女もいれば老婆もいる｣80代･阿木燿子さんが義父介護と宇崎竜童さんとの暮らしで見つけた\"自分の広げ方\" | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966136?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "引っ込み思案だった阿木燿子さんは､宇崎竜童さんとの出会いをきっかけに作詞家の道へ。夫婦が役割に縛られず互いの可能性を認め合う理由や､認知症の義父が忘れなかった言葉とは――80代になった今も新しい自分…",
-      "published": "2026/12/04 08:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/8/1/1200w/img_81fc380e87ad0d24d51ad84c4904aa60284730.jpg?nextgen=false"
+      "title": "今こそ学びたい｢円高の歴史｣､プラザ合意､ルーブル合意の交渉当事者による克明な記録 行天豊雄『円の興亡』を読む(上) | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966604?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ビジネスに効く名著のエッセンスを識者がコンパクトに解説。今回は､『円の興亡 ｢通貨マフィア｣の独白』（行天豊雄 著）を唐鎌大輔氏が読み解きます（上編）。",
+      "published": "2026/12/05 16:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/5/8/1200w/img_58ae8020e2f306b2f37eb00f8d83c373159323.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "認知症の前段階《認知症グレーゾーン》の母親が｢帰りは何時になるの？｣と娘に何度でも聞いてくる\"切ない胸の内\" | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/965178?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "認知症はある日突然発症するのではなく､その前段階として｢グレーゾーン｣＝軽度認知障害（MCI）が必ず存在します。実は高齢者の約3人に1人がこの段階か認知症。もの忘れは老化？　それともグレーゾーン？　…",
-      "published": "2026/12/04 08:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/4/a/1200w/img_4ad74b6025519a0339a1ce5ee44a776d224800.jpg?nextgen=false"
+      "title": "柔軟性を欠いたドイツが目指す｢戦略国家｣方針がウクライナの和平への道を険しくする | キャリア・教育 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966601?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "ウクライナ和平をめぐり､ロシア･アメリカ･ウクライナによる協議が進展を見せる中､ドイツが戦略国家への転換を模索し始めたことで､交渉は新たな複雑さを帯びています。和平への道筋は本当に開けるのか､その行…",
+      "published": "2026/12/05 16:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/3/8/1200w/img_388c3a176227778211cfbde9d9981b2142463.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "まるでヨーロッパの小さな村《麻布台ヒルズ クリスマスマーケット》で\"絶品のグルメ\"とクリスマス雑貨を満喫 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/965986?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "11月下旬から開催中の『麻布台ヒルズ クリスマスマーケット』。今年の見どころとは？現地に足を運びました。",
-      "published": "2026/12/04 07:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/b/0/1200w/img_b03bd14e76e109f7b6d9aed92addad9d708695.jpg?nextgen=false"
+      "title": "教員の奨学金返還免除はズルい？　30年前に消えた制度がなぜ今復活を検討されているのか | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966484?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "教員として一定期間働けば奨学金返還が免除される制度が､約30年ぶりに復活する見込みです。背景には教員不足や勤務の厳しさがあり､経済的支援で人材確保を目指していますが､その是非や対象範囲には議論も。果…",
+      "published": "2026/12/05 13:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/f/d/1200w/img_fd711af908a6944e66cbc4467770d0b3220482.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "朝日新聞を定年退職後にスペインで豆腐屋になった元記者が｢コロナ禍2000日｣の記録を自費出版する理由 | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966437?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "コロナ禍の2000日間を克明に記録し続けた外岡秀俊さんの遺志を､バルセロナで豆腐店を営んだ元記者･清水建宇さんが受け継ぎ､一冊の本が誕生しました。",
-      "published": "2026/12/04 07:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/d/5/1200w/img_d5d8273a1df28fa0a5fc675c181b222a466743.jpg?nextgen=false"
+      "title": "食べたお菓子に注文殺到､《藤井聡太の\"巨大経済圏\"》がすごすぎる…新聞社が明かす｢新聞×将棋｣蜜月関係に起きた変化 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/965406?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "将棋界のスター･藤井聡太の活躍は､いまやメディアの構造まで動かす社会現象となっています。伝統的な新聞社主催からネット中継への転換､そしてスポンサーの熱狂。その背景には何があるのでしょうか？",
+      "published": "2026/12/05 12:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/e/0/1200w/img_e07e79b59ae635626b6335b697166bad254049.jpg?nextgen=false"
     }
   ]
 }
