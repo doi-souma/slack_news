@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-13T13:27:49.191766+00:00",
+  "generated_at": "2026-12-14T14:05:11.158301+00:00",
   "articles": [
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-      "summary": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
-      "published": "2026/12/13 07:57",
+      "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？　同社に聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
+      "summary": "ウォンテッドリーは12月14日、求人マッチングサイト「Wantedly」への不正アクセスの第2報を公表した。ユーザーの氏名や勤務先のほか、採用管理システムを使う企業の担当者の情報も流出したとしている。",
+      "published": "2026/12/14 17:22",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "Premiereのカラーモードに込められたカラリストの矜持　プロダクト マネージャーに聞く、直感的グレーディングとは",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
-      "summary": "映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波形表示にも、明確な目的があった。",
-      "published": "2026/12/12 23:58",
+      "title": "Microsoft Azureで大規模障害、日本にも影響　ソフトウェア更新に起因する可能性（復旧）",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
+      "summary": "Microsoftの「Microsoft Azure」で、日本時間12月14日午前2時半ごろから日本を含む世界の広い地域で障害が発生している。Azure Storageのサーバ管理コンポーネント「Host Agent」の不具合が原因で、関連サービスにも影響が及んだ。メモリ破損の兆候があり、最近のソフトウェア変更に起因する可能性があるという。",
+      "published": "2026/12/14 15:18",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
-      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-      "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
-      "published": "2026/12/12 09:26",
+      "title": "Microsoft Azureの大規模障害、約11時間で復旧　根本原因は引き続き調査中",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+      "summary": "Microsoftは12月14日、同日午前2時20分ごろから発生していた「Microsoft Azure」の世界規模の障害が午後1時30分に復旧したと発表した。Azure Storageの管理コンポーネント「Host Agent」のメモリ破損が原因の一端で、VMなど関連サービスにも影響した。72時間以内に暫定の事後報告書を公開する予定だ。",
+      "published": "2026/12/14 15:16",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？　初報から3週間後の初会見で語ったこと",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
-      "summary": "楽天証券は12月11日、テスト環境への不正アクセスで顧客情報が漏えいした問題を受けて、記者会見を開いた。11月17日に第1報を公表してから3週間以上たち、会見を開くのは初めて。楠雄治社長と、常務執行役員の石井智晶氏（IT本部管掌）、由井秀和氏（経営企画本部管掌）が登壇した。",
-      "published": "2026/12/11 21:33",
+      "title": "「じゃらんnet」定期メンテ延長、作業中に不審なアクセス　リクルート「情報漏えいの有無は調査中」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004001/",
+      "summary": "リクルートは12月14日、「じゃらんnet」の定期メンテナンス中に不審なアクセスを検知した。メンテを延長し、再開時刻は未定。情報漏えいの有無は調査中。10日に検知した不正アクセスとの関連はないという。",
+      "published": "2026/12/14 13:40",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「楽天証券離れ」止まらず？　松井証券への国内株移管、12月は20倍の見込み",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
-      "summary": "松井証券は12月11日、楽天証券からの12月の国内株移管額が、1?10月の単月平均の20倍に及ぶ見込みと、ITmedia NEWSの取材に対し明らかにした。",
-      "published": "2026/12/11 19:03",
+      "title": "ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+      "summary": "11月18日から12月6日にかけて不正アクセスを受け、一部の顧客のメールアドレスが外部に流出したことを確認した。",
+      "published": "2026/12/14 13:31",
       "image_url": ""
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ウクライナでバス2台などに攻撃、計29人死亡　ゼレンスキー氏は「狂気」と非難",
-      "url": "https://www.bbc.com/japanese/articles/cqrmgr7wjmpxo?at_medium=RSS&at_campaign=rss",
-      "summary": "ウクライナの首都キーウと南部主要都市で11日、ロシアによる乗り合いバスなどに対する攻撃があり、当局によると合わせて29人が殺害された。",
-      "published": "2026/12/12 11:29",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+      "title": "バーナム英首相、G20サミットでプーチン氏を非難すると　リモートで参加なら",
+      "url": "https://www.bbc.com/japanese/articles/cwn704d8012yo?at_medium=RSS&at_campaign=rss",
+      "summary": "14日からアメリカで開かれる主要20カ国・地域（G20）首脳会議にロシアのプーチン大統領がリモートで参加する予定となったことを受け、イギリスのバーナム首相は13日、「慎重に考えた結果」、会議の場にはとどまり、その場でプーチン氏を非難すると表明した。",
+      "published": "2026/12/14 13:12",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ハリー英王子夫妻や元英首相らのパスポート情報が流出か……各国の入管システムの欠陥を米研究者が指摘",
-      "url": "https://www.bbc.com/japanese/articles/cxm2mgl08mldo?at_medium=RSS&at_campaign=rss",
-      "summary": "アメリカの安全保障研究者が、各国の入国管理システムの弱点を暴く研究の中で、数百万人分の個人情報にアクセスできたと明らかにし、イギリス王室サセックス公爵ハリー王子や妻のメガン妃など、著名人のパスポートと思われる画像を11日に公開した。画像の一部はぼかされいる。",
-      "published": "2026/12/12 10:06",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a02/live/b78e4530-f54c-11f1-a3b0-edb0cfb0b68a.png"
+      "title": "セルビアの工場で大規模爆発、14人死亡　住民6000人超が避難生活",
+      "url": "https://www.bbc.com/japanese/articles/ckn80e6j2ld0o?at_medium=RSS&at_campaign=rss",
+      "summary": "セルビアの首都ベオグラード近郊のバリチで12日、爆発物製造工場が爆発し、大きな被害が出ている。当局によると、13日時点で死者は14人となり、負傷者も1700人を超えた。周辺では住民6000人以上が自宅外で避難を続けている。当局は、原因は不明だとし、臆測を控えるよう警告している。",
+      "published": "2026/12/14 13:25",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ウクライナとロシア、一時停戦を支持　クリスマスと新年に合わせトランプ氏が働きかけ",
-      "url": "https://www.bbc.com/japanese/articles/c5wy4mxjrmnzo?at_medium=RSS&at_campaign=rss",
-      "summary": "ウクライナのゼレンスキー大統領とロシアのプーチン大統領は11日、アメリカのトランプ大統領と個別に電話協議し、クリスマスと年末年始の停戦案への支持を表明した。トランプ氏が明らかにした。",
-      "published": "2026/12/12 09:19",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
+      "title": "イスラエル新外相、ガザ住民の苦しみは「人道的な悲劇」と　前政権から大きな転換",
+      "url": "https://www.bbc.com/japanese/articles/cqr7gd4x2ln2o?at_medium=RSS&at_campaign=rss",
+      "summary": "イスラエルのラピド新外相は13日、エルサレムの外務省での引き継ぎ式で演説し、パレスチナ・ガザ地区の人々の苦しみについて「人道的悲劇」だと述べた。ネタニヤフ前政権でサール前外相が示してきたイスラエル政府としての姿勢からの大きな転換となった。",
+      "published": "2026/12/14 16:12",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "英ダイアナ元妃の「リベンジドレス」に9億円超、チリの博物館が落札",
-      "url": "https://www.bbc.com/japanese/articles/cm4gnyj45ye4o?at_medium=RSS&at_campaign=rss",
-      "summary": "イギリスのダイアナ元妃が約30年前に着用し、「リベンジドレス」として知られる黒いドレスが9日、米ニューヨークで行われた競売大手サザビーズのオークションで580万ドル（約9億3700万円）で落札された。これに「バイヤーズ・プレミアム」と呼ばれる買い手手数料が加算され、最終的な購入額は720万ドル（約11億6300万円）に上った。",
-      "published": "2026/12/12 10:51",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f7c/live/05ab4d10-f54f-11f1-8195-9b194497d3ab.jpg"
+      "title": "いたるところに破壊の跡……セルビアの爆薬工場の爆発、甚大な被害を受けた町をBBCが取材",
+      "url": "https://www.bbc.com/japanese/watch/cqkgmvzvl775o?at_medium=RSS&at_campaign=rss",
+      "summary": "セルビアの首都ベオグラード近郊の町バリチは、12日未明に発生した爆発物製造工場の爆発で、甚大な被害を受けた。工場から約500メートルの地点を取材したBBCのニック・ビーク欧州特派員が報告する。",
+      "published": "2026/12/14 17:20",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f68/live/c93888c0-f6f2-11f1-a11e-7d1d67700488.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ナポレオンの剣、5.5億円で落札　フランス国外への持ち出しは禁止",
-      "url": "https://www.bbc.com/japanese/articles/cqrmgr7jlz9do?at_medium=RSS&at_campaign=rss",
-      "summary": "18世紀フランスの革命家ナポレオン・ボナパルトが携行したとされる剣が11日、パリで開かれたオークションで315万5000ユーロ（約5億5000万円）で落札された。サザビーズによると、ナポレオンは、後にフランス皇帝となる上で重要な出来事とされる1800年の「マレンゴの戦い」でこのサーベルを携えていたという。",
-      "published": "2026/12/12 11:28",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c88/live/eb652920-f545-11f1-a11e-7d1d67700488.jpg"
+      "title": "AIモデルの学習の仕組み「我々には分からない」　米アントロピックCEO",
+      "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo?at_medium=RSS&at_campaign=rss",
+      "summary": "米人工知能（AI）大手アンソロピックのダリオ・アモデイ最高経営責任者（CEO）は、同社を含むテクノロジー企業は、AIモデルの内部で何が起こっているのかを分かっていないと述べた。AIモデルの学習については、「橋を設計するというよりは、植物を育てるようなものだ」とも、アモデイ氏は述べた。",
+      "published": "2026/12/14 17:33",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？ | ビジネス | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967211?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "サイバー攻撃が相次ぎ､企業の情報漏洩が日常茶飯事となった現代､資産や個人情報は本当に守られているのでしょうか。情報漏洩､貸金庫窃盗､さらには公的資金の無駄遣い――ヤバい会社大賞2026をお届けします。",
-      "published": "2026/12/13 16:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/0/2/1200w/img_026e0775ad9767b5fabd56b9f519d790669600.jpg?nextgen=false"
+      "title": "【資産10億円億り人が教える】年収を上げるには？仕事に生きるおすすめの本／土台を作る“時間・習慣術”／自分のファンを作る社内コミュニケーション／ビジネススキルを伸ばす本【達人に密着！本の選び方】 | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967559?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "資産10億円の投資の達人・上岡正明氏は本をどのように選んでいるのか。本から得た知識やスキルを、会社経営などに生かしてきたという上岡さんの本選びに密着しました。本は、ビジネスパーソンにとって最強ともい…",
+      "published": "2026/12/14 19:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/c/2/1200w/img_c2ce4b0c4fa356233b91c9239099b2ba231937.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "110番に電話をかけて｢少林寺じゃー！｣と叫ぶだけ…大人には意味不明な《迷惑動画》が中学生を駆り立てるワケ | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966799?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "｢バズ｣を狙い､SNSの再生数や注目を集めたい子供たちが､交番への迷惑行為を動画撮影し投稿する――今やその映像は模倣と拡散を呼び､大人には理解しがたい過激な流行となっています。なぜSNSは子供の行動…",
-      "published": "2026/12/13 12:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/4/d/1200w/img_4d8e8f9e30d56fdaea719dab968d7e02441563.jpg?nextgen=false"
+      "title": "｢イニシャルトークは良くない｣との声も⋯SUPER EIGHT･丸山隆平の｢後輩アイドルK批判｣で40代筆者が共感した\"ある部分\" | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967502?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "SUPER EIGHTの丸山隆平が後輩アイドルへの発言でネット上に波紋を広げた｢イニシャルトーク騒動｣。批判を集めていますが､",
+      "published": "2026/12/14 16:15",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/b/f/1200w/img_bfef826243082a05e72ad6f5124d6d4d228601.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "セールスフォースの四半期売上高が1.8兆円に拡大 スラックは協業ツールから｢エージェントのインフラ｣へ | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "セールスフォースが12月2日、2026年8〜10月期の決算を発表。売上高は116億ドル（前年比13%増、約1.8兆円）で、四半期として初めて110億ドルを超えました。売上高、cRPO（今後12カ月以…",
-      "published": "2026/12/13 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/2/7/1200w/img_2788b681d89354a738cb35460099fef551517.jpg?nextgen=false"
+      "title": "社内研修の｢賞味期限｣をいかに延ばすか…新事業創出につながりにくい現状を打破するカギは受講者の欲求を刺激すること | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967185?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "新事業創出を目指す企業では､研修が現場でどれだけ力を発揮するかが大きな課題です。知識の\"賞味期限\"はなぜ短いのか､持続する学びのカギとは何か。意欲と行動が互いに支え合う研修設計の秘訣に迫ります。",
+      "published": "2026/12/14 16:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/f/b/1200w/img_fb90b287e7f6d356aa813df3ff7a105083009.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "豊臣秀長が52歳で死ななければ｢朝鮮出兵｣｢秀次事件｣はどうなっていたか？《豊臣家の良心の死》が変えた日本の未来 | キャリア・教育 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966949?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "連載｢秀吉を天下人にした男､豊臣秀長の実像｣の最終回となる第52回は､もしも秀長が秀吉より長生きしていたならば､どんな未来があり得たか。真山知幸氏が解説します。",
-      "published": "2026/12/13 10:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/0/a/1200w/img_0a91052b7963a25fca6a130516133ab2514862.jpg?nextgen=false"
+      "title": "【独自】金融庁と関東財務局がタマホームに報告徴求命令､火災保険の不正請求をめぐる問題で実態を調査 | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967533?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "大手住宅メーカー･タマホームが､損害保険の不正請求疑惑で金融庁から報告徴求命令を受けたことがわかりました。複数支店での架空請求や水増し請求が200件以上判明して業界を揺るがす事態に発展しています。",
+      "published": "2026/12/14 15:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/a/5/1200w/img_a52f2039b0367aaf30b04f1a00061bde145037.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "｢新規客が増えない…｣と嘆く企業PRに朗報→中小企業の新規開拓は｢既存のお客様から｣と言い切れる奥深い理由 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/964313?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "新規顧客開拓だけが成長戦略だと思い込んでいませんか？　実は既存顧客に改めて価値を伝えることで､大きなビジネスチャンスが生まれます。畳業界の取り組みを例に､PRのプロが､ブランドを育てる｢言葉の力｣を…",
-      "published": "2026/12/13 09:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/e/a/1200w/img_ea81b2e96b439f160023e666dd9e581e81369.jpg?nextgen=false"
+      "title": "若者支持率が20ポイント急落､\"新たな財源問題\"に身内からも批判噴出… 高市内閣を覆う前代未聞の｢モヤモヤ感｣の正体 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967529?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "永田町を何とも言えない｢モヤモヤ感｣が覆っています。それが国民にも伝播したのか､高市内閣の支持率は下落傾向。茨城県議選でも自民党が想定外の苦戦を喫しています。高支持率を維持してきた政権に､何が起きて…",
+      "published": "2026/12/14 15:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/d/b/1200w/img_dbef4e02286bec493f689051be544bf3296770.jpg?nextgen=false"
     }
   ]
 }
