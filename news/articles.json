@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-14T14:05:11.158301+00:00",
+  "generated_at": "2026-12-15T19:31:16.566486+00:00",
   "articles": [
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？　同社に聞いた",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
-      "summary": "ウォンテッドリーは12月14日、求人マッチングサイト「Wantedly」への不正アクセスの第2報を公表した。ユーザーの氏名や勤務先のほか、採用管理システムを使う企業の担当者の情報も流出したとしている。",
-      "published": "2026/12/14 17:22",
+      "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
+      "summary": "国民民主党の玉木雄一郎代表は12月15日、フロンティアAIの開発ペースは米国や中国、ロシアでも制御する必要があるとし、AIを使ったサイバー攻撃への防御体制を党の安全保障政策の柱の1つに挙げた。",
+      "published": "2026/12/15 16:14",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "Microsoft Azureで大規模障害、日本にも影響　ソフトウェア更新に起因する可能性（復旧）",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
-      "summary": "Microsoftの「Microsoft Azure」で、日本時間12月14日午前2時半ごろから日本を含む世界の広い地域で障害が発生している。Azure Storageのサーバ管理コンポーネント「Host Agent」の不具合が原因で、関連サービスにも影響が及んだ。メモリ破損の兆候があり、最近のソフトウェア変更に起因する可能性があるという。",
-      "published": "2026/12/14 15:18",
+      "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増　約1万人で抜き打ち実験　米研究PNAS掲載",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
+      "summary": "米カリフォルニア大学アーバイン校に所属する研究者がPNASで発表した論文「Modest loss of sleep increases susceptibility to cybersecurity threats」は、わずかな睡眠不足でも、フィッシング詐欺に引っかかるリスクが高まることを、模擬フィッシングメールを使った実験で示した研究報告だ。",
+      "published": "2026/12/15 12:00",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "Microsoft Azureの大規模障害、約11時間で復旧　根本原因は引き続き調査中",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
-      "summary": "Microsoftは12月14日、同日午前2時20分ごろから発生していた「Microsoft Azure」の世界規模の障害が午後1時30分に復旧したと発表した。Azure Storageの管理コンポーネント「Host Agent」のメモリ破損が原因の一端で、VMなど関連サービスにも影響した。72時間以内に暫定の事後報告書を公開する予定だ。",
-      "published": "2026/12/14 15:16",
+      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知　ユーザーに設定や監視の強化呼びかけ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004033/",
+      "summary": "",
+      "published": "2026/12/15 11:16",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「じゃらんnet」定期メンテ延長、作業中に不審なアクセス　リクルート「情報漏えいの有無は調査中」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004001/",
-      "summary": "リクルートは12月14日、「じゃらんnet」の定期メンテナンス中に不審なアクセスを検知した。メンテを延長し、再開時刻は未定。情報漏えいの有無は調査中。10日に検知した不正アクセスとの関連はないという。",
-      "published": "2026/12/14 13:40",
+      "title": "300万円でも売れる「トイレ個室の動画広告」　出稿企業なぜ増加",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003965/",
+      "summary": "都心のオフィスビルや商業施設内のトイレの個室で流れる「広告枠」が売れている。個室内の壁に設置した小型のデジタルサイネージに広告を表示する仕組みだ。",
+      "published": "2026/12/15 10:47",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
-      "summary": "11月18日から12月6日にかけて不正アクセスを受け、一部の顧客のメールアドレスが外部に流出したことを確認した。",
-      "published": "2026/12/14 13:31",
+      "title": "Google、「Gemini Live」をAIエージェントに進化　会話終了後も作業を継続、日本でも無料提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004030/",
+      "summary": "Googleは、音声対話機能「Gemini Live」の大幅アップデートを発表した。音声会話やカメラ・画面共有を通じて複数の作業を並行して依頼でき、通話終了や端末ロック後もバックグラウンドで処理を続ける。日本でもAndroidとiOS向けに無料で順次提供し、米国など4カ国では消費者向け「Geminiエージェント」も始める。",
+      "published": "2026/12/15 10:18",
       "image_url": ""
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "バーナム英首相、G20サミットでプーチン氏を非難すると　リモートで参加なら",
-      "url": "https://www.bbc.com/japanese/articles/cwn704d8012yo?at_medium=RSS&at_campaign=rss",
-      "summary": "14日からアメリカで開かれる主要20カ国・地域（G20）首脳会議にロシアのプーチン大統領がリモートで参加する予定となったことを受け、イギリスのバーナム首相は13日、「慎重に考えた結果」、会議の場にはとどまり、その場でプーチン氏を非難すると表明した。",
-      "published": "2026/12/14 13:12",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png"
+      "title": "プーチン氏、ウクライナでの戦争は侵攻ではないとG20サミットで主張　バーナム氏は「殺りくをやめる」よう要求",
+      "url": "https://www.bbc.com/japanese/articles/cwn83m3r27jdo?at_medium=RSS&at_campaign=rss",
+      "summary": "主要20カ国・地域（G20）首脳会議が14日、米フロリダ州で始まった。オンラインで出席したロシアのプーチン大統領は、ロシアはウクライナを侵攻していないと強硬に主張した。イギリスのバーナム首相は、プーチン氏に対し、軍事行動を即時停止するよう強く求めた。",
+      "published": "2026/12/15 11:49",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bcc3/live/49661680-f82d-11f1-a177-cdd300155b36.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "セルビアの工場で大規模爆発、14人死亡　住民6000人超が避難生活",
-      "url": "https://www.bbc.com/japanese/articles/ckn80e6j2ld0o?at_medium=RSS&at_campaign=rss",
-      "summary": "セルビアの首都ベオグラード近郊のバリチで12日、爆発物製造工場が爆発し、大きな被害が出ている。当局によると、13日時点で死者は14人となり、負傷者も1700人を超えた。周辺では住民6000人以上が自宅外で避難を続けている。当局は、原因は不明だとし、臆測を控えるよう警告している。",
-      "published": "2026/12/14 13:25",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg"
+      "title": "トランプ氏、G20サミットでのプーチン氏批判に反論　戦争終結には「2人必要」だと",
+      "url": "https://www.bbc.com/japanese/articles/cxnv40denjyro?at_medium=RSS&at_campaign=rss",
+      "summary": "アメリカのトランプ大統領は14日、フロリダ州マイアミで開かれている主要20カ国・地域（G20）首脳会議の会場で、ウクライナでの戦争の終結について「タンゴを踊るには2人必要だ」と述べ、責任を分け合うべきだとの考えを示した。この日の首脳会議（サミット）では、ロシアのプーチン大統領に対する批判が欧州側から相次いだが、これに反論した格好となった。",
+      "published": "2026/12/15 17:28",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/02ed/live/a1bc0070-f854-11f1-a11e-7d1d67700488.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "イスラエル新外相、ガザ住民の苦しみは「人道的な悲劇」と　前政権から大きな転換",
-      "url": "https://www.bbc.com/japanese/articles/cqr7gd4x2ln2o?at_medium=RSS&at_campaign=rss",
-      "summary": "イスラエルのラピド新外相は13日、エルサレムの外務省での引き継ぎ式で演説し、パレスチナ・ガザ地区の人々の苦しみについて「人道的悲劇」だと述べた。ネタニヤフ前政権でサール前外相が示してきたイスラエル政府としての姿勢からの大きな転換となった。",
-      "published": "2026/12/14 16:12",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg"
+      "title": "中国系移民の地下鉄での暴行死、17歳被告が無罪主張　米ニューヨーク",
+      "url": "https://www.bbc.com/japanese/articles/cxg5rj8g713go?at_medium=RSS&at_campaign=rss",
+      "summary": "米ニューヨーク市の地下鉄で先月、中国系移民の男性料理人が残忍な暴行を受け、今月4日に死亡した事件で、第2級殺人罪で訴追された17歳の少年が14日、出廷し、無罪を主張した。",
+      "published": "2026/12/15 13:52",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "いたるところに破壊の跡……セルビアの爆薬工場の爆発、甚大な被害を受けた町をBBCが取材",
-      "url": "https://www.bbc.com/japanese/watch/cqkgmvzvl775o?at_medium=RSS&at_campaign=rss",
-      "summary": "セルビアの首都ベオグラード近郊の町バリチは、12日未明に発生した爆発物製造工場の爆発で、甚大な被害を受けた。工場から約500メートルの地点を取材したBBCのニック・ビーク欧州特派員が報告する。",
-      "published": "2026/12/14 17:20",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f68/live/c93888c0-f6f2-11f1-a11e-7d1d67700488.jpg"
+      "title": "6月のサイバー攻撃、「ほぼ確実」にロシアが関与と英首相　エネルギー部門が標的に",
+      "url": "https://www.bbc.com/japanese/articles/c52e897k3jpno?at_medium=RSS&at_campaign=rss",
+      "summary": "イギリスのアンディ・バーナム首相は14日、6月に同国のエネルギー分野を標的としたサイバー攻撃があり、「ほぼ確実に」ロシアが関与していたとの見解を示した。",
+      "published": "2026/12/15 16:12",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80bd/live/0e953d30-f772-11f1-aff4-0df147daa061.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "AIモデルの学習の仕組み「我々には分からない」　米アントロピックCEO",
-      "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo?at_medium=RSS&at_campaign=rss",
-      "summary": "米人工知能（AI）大手アンソロピックのダリオ・アモデイ最高経営責任者（CEO）は、同社を含むテクノロジー企業は、AIモデルの内部で何が起こっているのかを分かっていないと述べた。AIモデルの学習については、「橋を設計するというよりは、植物を育てるようなものだ」とも、アモデイ氏は述べた。",
-      "published": "2026/12/14 17:33",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg"
+      "title": "米投資家バフェット氏、長年の従業員らに数百万ドルの遺産",
+      "url": "https://www.bbc.com/japanese/articles/ckdd18412gj5o?at_medium=RSS&at_campaign=rss",
+      "summary": "今月初めに死去したアメリカの著名投資家ウォーレン・バフェット氏が、自身の投資会社に長年勤めた従業員らに数百万ドルを遺贈すると決めていたことが、公開された遺言から明らかになった。個人秘書には300万ドル（約4億8500万円）が贈られる。",
+      "published": "2026/12/15 20:24",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "【資産10億円億り人が教える】年収を上げるには？仕事に生きるおすすめの本／土台を作る“時間・習慣術”／自分のファンを作る社内コミュニケーション／ビジネススキルを伸ばす本【達人に密着！本の選び方】 | ビジネス | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967559?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "資産10億円の投資の達人・上岡正明氏は本をどのように選んでいるのか。本から得た知識やスキルを、会社経営などに生かしてきたという上岡さんの本選びに密着しました。本は、ビジネスパーソンにとって最強ともい…",
-      "published": "2026/12/14 19:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/c/2/1200w/img_c2ce4b0c4fa356233b91c9239099b2ba231937.jpg?nextgen=false"
+      "title": "｢ビスタカーやテレビカー｣西の大手私鉄､昭和の記憶　特急から路面電車まで､関西5社と九州の｢個性派｣ | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967464?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "全国の大手私鉄各社はそれぞれ個性のある車両を走らせてきました。｢私鉄王国｣と呼ばれた関西では競争の中でさまざまな名車が生まれました。鉄道写真家･南正時氏が撮影した､関西と九州の大手私鉄を走った｢昭和…",
+      "published": "2026/12/16 04:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/2/a/1200w/img_2aa1a0785f6c74a91181e4824f557cc6288519.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "｢イニシャルトークは良くない｣との声も⋯SUPER EIGHT･丸山隆平の｢後輩アイドルK批判｣で40代筆者が共感した\"ある部分\" | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967502?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "SUPER EIGHTの丸山隆平が後輩アイドルへの発言でネット上に波紋を広げた｢イニシャルトーク騒動｣。批判を集めていますが､",
-      "published": "2026/12/14 16:15",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/b/f/1200w/img_bfef826243082a05e72ad6f5124d6d4d228601.jpg?nextgen=false"
+      "title": "【2027年予算どうなる？】利上げと積極財政は矛盾？／円安は副作用？／リフレ政策は終了／消費減税でも財源確保できる？／防衛予算､大丈夫？／最悪シナリオはAIバブル？／国債残高が膨らんでも問題ない？ | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967696?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "リフレ政策は金利上昇や円安、積極財政の議論にどうつながっていたのか。これまでの経緯を振り返り、2027年予算や今後の論点を整理する。日銀の金融政策や17分野投資、防衛予算・消費減税の財源は今後どうな…",
+      "published": "2026/12/15 19:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/9/a/1200w/img_9ad29fbf1439372d4668650d977f4c27286950.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "社内研修の｢賞味期限｣をいかに延ばすか…新事業創出につながりにくい現状を打破するカギは受講者の欲求を刺激すること | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967185?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "新事業創出を目指す企業では､研修が現場でどれだけ力を発揮するかが大きな課題です。知識の\"賞味期限\"はなぜ短いのか､持続する学びのカギとは何か。意欲と行動が互いに支え合う研修設計の秘訣に迫ります。",
-      "published": "2026/12/14 16:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/f/b/1200w/img_fb90b287e7f6d356aa813df3ff7a105083009.jpg?nextgen=false"
+      "title": "楽天証券｢見舞金2000円｣に広がる強い不満…GMOより無難に見えた記者会見の裏で進む《集団訴訟9.7万人超》の深刻度 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967616?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "大規模な情報漏洩問題を受けて､楽天証券が行なった記者会見や対応方針に対し､多くの批判が集まっています。｢楽天経済圏｣全体への信頼低下も懸念される中､企業が果たすべき責任や今後の再発防止策とは何でしょ…",
+      "published": "2026/12/15 18:40",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/f/5/1200w/img_f5ac9569335c54d19d959709a8c1ec45379919.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "【独自】金融庁と関東財務局がタマホームに報告徴求命令､火災保険の不正請求をめぐる問題で実態を調査 | ビジネス | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967533?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "大手住宅メーカー･タマホームが､損害保険の不正請求疑惑で金融庁から報告徴求命令を受けたことがわかりました。複数支店での架空請求や水増し請求が200件以上判明して業界を揺るがす事態に発展しています。",
-      "published": "2026/12/14 15:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/a/5/1200w/img_a52f2039b0367aaf30b04f1a00061bde145037.jpg?nextgen=false"
+      "title": "47年ぶり歴史的採決に\"速報なし\"､消費税減税｢逆転可決｣が浮き彫りにしたオールドメディアと国民意識の決定的な\"ズレ\" | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967595?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "消費税減税法が47年ぶりの｢逆転可決｣で成立。来年4月から飲食料品の税率が1％に引き下げられることが決定しました。これに関して主要メディアは成立直後も速報を流しませんでした。なぜ歴史的瞬間が軽視され…",
+      "published": "2026/12/15 15:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/c/5/1200w/img_c5c11b7b7a56bfe30d8f1e5bd2b96c7d463890.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "若者支持率が20ポイント急落､\"新たな財源問題\"に身内からも批判噴出… 高市内閣を覆う前代未聞の｢モヤモヤ感｣の正体 | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967529?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "永田町を何とも言えない｢モヤモヤ感｣が覆っています。それが国民にも伝播したのか､高市内閣の支持率は下落傾向。茨城県議選でも自民党が想定外の苦戦を喫しています。高支持率を維持してきた政権に､何が起きて…",
-      "published": "2026/12/14 15:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/d/b/1200w/img_dbef4e02286bec493f689051be544bf3296770.jpg?nextgen=false"
+      "title": "アベノミクス時代､人々の行動は経済学の想定とは違った…中央銀行がそれでもノーベル賞研究のモデルを使い続ける理由 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967471?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2026年ノーベル経済学賞を受賞した研究の内容や学界への影響､現実の金融政策との関係について､マクロ経済学を専門とする東京大学の青木浩介教授に話を聞きました。全3回の3回目では､研究が｢アベノミクス…",
+      "published": "2026/12/15 15:02",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/9/5/1200w/img_95477bb4b7a1002cd8483437a849bcb9577614.jpg?nextgen=false"
     }
   ]
 }
