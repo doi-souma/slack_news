@@ -1,50 +1,86 @@
 {
-  "generated_at": "2026-12-21T05:40:54.882260+00:00",
+  "generated_at": "2026-12-22T06:43:51.090780+00:00",
   "articles": [
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止　開発基盤「Volt MX」に脆弱性",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
-      "summary": "SBIネオバンキングシステムは銀行アプリへの不正アクセスの原因が、ソフトバンクが販売するアプリ開発基盤の脆弱性だったと発表した。18日には停止対象を全13行に拡大し、21日時点で復旧を発表していない。",
-      "published": "2026/12/21 13:33",
+      "title": "PayPay、推奨iOSを「16以上」から「18以上の最新版」に引き上げ　安全対策で",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004288/",
+      "summary": "古いiOSをめぐっては、脆弱性を狙った端末乗っ取りが問題になっており、金融関連サービスで更新を促す動きが広がっている。",
+      "published": "2026/12/22 13:36",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "三井住友銀行アプリ、不具合修正と同日に不正出金報道でSNSざわつく……　同行に聞いた",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004227/",
-      "summary": "三井住友銀行アプリを巡る不正出金被害の報道と、アプリの不具合修正やOS更新の呼びかけの時期が重なり、SNSで憶測が広がっている。同行はITmedia NEWSの取材に対し、両者の関連性を否定した。",
-      "published": "2026/12/21 13:11",
+      "title": "マイナポータルに不正アクセス　自治体への電子申請など一部停止　デジタル相が明らかに",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+      "summary": "古川俊治デジタル大臣は12月22日、マイナポータル関連システムへの不正アクセスを明らかにした。19日から引っ越しなどの電子申請ができない状態が続いており、デジタル庁は個人情報への影響などを調査している。",
+      "published": "2026/12/22 13:21",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "ロボットと人の恋愛を規制？　中国政府がガイドライン提案　「感情的な依存」を危惧",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004085/",
-      "summary": "中国政府がヒト形ロボットと人間との恋愛関係を国家として規制する倫理基準の制定を提案し、パブリックコメントを募っている。中国では男性と女性の姿をした等身大のコンパニオンロボットが発売されるなど、日常生活にも職場にもロボットが浸透しつつある。",
-      "published": "2026/12/21 12:00",
+      "title": "“顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
+      "summary": "2度にわたり不正アクセス受け、ユーザー情報が閲覧したか流出した。",
+      "published": "2026/12/22 12:53",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「AIの攻防も一句に」川柳が映す採用現場の本音、学生の待遇重視や無断欠席も課題　就活リサーチ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004220/",
-      "summary": "就活で生成AIの利用経験がある学生が8割超となる中、就職情報会社キャリタスが募った川柳は「AI対AI」の構図や説明会の無断欠席など、採用現場の悩みを映し出している。",
-      "published": "2026/12/21 11:54",
+      "title": "Epic Games、ゲーム素材のAI学習禁止を巡り物議　「AIに全面注力」のCEOが理由を説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004279/",
+      "summary": "Epic Gamesの改定版利用規約にある、ゲーム素材の生成AI学習を禁じる条項が物議を醸している。AI活用を積極的に推進する姿勢との矛盾を指摘する声に対し、ティム・スウィーニーCEOは「フォートナイト」に含まれる他社の知的財産や外部クリエイターの作品を保護するための規定だと説明した。",
+      "published": "2026/12/22 12:05",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "AI起業家の支援組織設立　前LINEヤフー会長の川辺氏、「『バカ者の革命』ポイント」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004219/",
-      "summary": "国際社会経済研究所が12月18日に設立したAI起業家の支援組織「ソロユニコーン・ラボラトリーズ東京」は、米ニューヨークの同様の集まりとも連携し、企業価値10億ドル以上の「ユニコーン」の育成を目指す。",
-      "published": "2026/12/21 11:27",
+      "title": "ソニー、タムロンの完全子会社化提案を撤回　タムロンが「検討終了」発表",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004277/",
+      "summary": "タムロンは21日、ソニーから提案撤回の連絡を受けた。",
+      "published": "2026/12/22 12:02",
       "image_url": ""
+    },
+    {
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "米議会、AI半導体の輸出規制強化法案を可決　エヌビディアのスキャンダル受け",
+      "url": "https://www.bbc.com/japanese/articles/cjy55ylvyqv5o?at_medium=RSS&at_campaign=rss",
+      "summary": "米連邦議会下院は21日、人工知能（AI）半導体の輸出規制強化法案を可決した。米国製のAI半導体を用いた機器を製造する国々について規制を強化し、規制対象国への密輸を防ぐために企業側に半導体の追跡を義務付ける。",
+      "published": "2026/12/22 14:34",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+    },
+    {
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "意識ない妻を他人にレイプさせ撮影、インターネットで公開……元夫に終身刑　イギリス",
+      "url": "https://www.bbc.com/japanese/articles/cm0llw8xwwxxo?at_medium=RSS&at_campaign=rss",
+      "summary": "イギリスの裁判所は21日、妻に薬物を投与してレイプし、他人を自宅に招いて妻への性的虐待をさせたなどとしてレイプ罪などに問われた被告に対し、最低25年の服役を伴う終身刑を言い渡した。",
+      "published": "2026/12/22 13:06",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8595/live/b150f280-fd71-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "AIモデルが指示のない「結婚式」のための仮想世界を作成　米オープンAIが実験を停止",
+      "url": "https://www.bbc.com/japanese/articles/cr899w9nvny7o?at_medium=RSS&at_campaign=rss",
+      "summary": "米オープンAIが開発したAIエージェントが、プロジェクトの実験中、集団結婚式のための仮想世界をつくり出し、現実世界の従業員を招待するなど、予期せぬ行動をとった。そのため同社はこの実験を中止したと、20日に明らかにした。",
+      "published": "2026/12/22 12:06",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
+    },
+    {
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "オンタリオ湖の「アメリカ湖」への改称、米自治体が提訴　トランプ氏に権限ないと",
+      "url": "https://www.bbc.com/japanese/articles/cr933pqppkd4o?at_medium=RSS&at_campaign=rss",
+      "summary": "米ニューヨーク州の自治体は21日、カナダとの国境にあるオンタリオ湖の名称を「アメリカ湖」に変更するよう指示した大統領令は違法だとして、トランプ大統領を相手とする訴訟を連邦裁判所に提起した。この変更により、観光などの分野で経済的な損害をこうむったと主張している。",
+      "published": "2026/12/22 14:09",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg"
     },
     {
       "category": "政治・国際情勢",
@@ -56,85 +92,49 @@
       "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
     },
     {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "レバノン首都で大規模な反政府デモ　ヒズボラ支持者ら武装解除などに抗議",
-      "url": "https://www.bbc.com/japanese/articles/cr3ww6nwd1j0o?at_medium=RSS&at_campaign=rss",
-      "summary": "レバノンで、イスラム教シーア派武装組織ヒズボラと政府の対立が激しさを増している。20日には首都ベイルートの中心部で、多数のヒズボラ支持者らが反政府デモを繰り広げた。参加者らが解散する際に発砲があり、少なくとも1人が死亡した。",
-      "published": "2026/12/21 11:48",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b308/live/44a541a0-fce4-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "イスラエル、新政権への抗議デモ相次ぐ　暴力に「屈しない」とアイゼンコット首相",
-      "url": "https://www.bbc.com/japanese/articles/c61kk30mwlnko?at_medium=RSS&at_campaign=rss",
-      "summary": "イスラエルで、アイゼンコット新首相の政権が発足後、ネタニヤフ前首相が支援する反政府デモが頻発し、暴力も発生している。19日のデモでは警備の警官数十人が負傷。アイゼンコット氏は閣僚に対し、「私たちは暴力に屈しない」と述べた。",
-      "published": "2026/12/21 14:14",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9237/live/e55fa860-fcf3-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "ヒズボラ支持者の大規模デモ、レバノン政府に抗議　ベイルート中心部からBBC報告",
-      "url": "https://www.bbc.com/japanese/watch/cke88d005ze9o?at_medium=RSS&at_campaign=rss",
-      "summary": "レバノンの政府とイスラム教シーア派組織ヒズボラの対立が激化する中、首都ベイルート中心部で20日、ヒズボラ支持者数万人が政府に対する抗議デモに参加した。BBCのヒューゴ・バシェーガ中東特派員が、ベイルートから報告する。",
-      "published": "2026/12/21 13:47",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "オーストラリア内務省にサイバー攻撃、公共機関や企業への影響相次ぐ",
-      "url": "https://www.bbc.com/japanese/articles/cqvgg3kr9x9mo?at_medium=RSS&at_campaign=rss",
-      "summary": "オーストラリア内務省は、サイバー攻撃によって「一部の非中核的なオンラインサービスに影響が出ている」として、対応にあたっている。オーストラリアではここ数週間、公共機関や企業を標的としたサイバー攻撃が相次いで起きている。",
-      "published": "2026/12/21 13:27",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg"
+      "category": "経済・金融",
+      "source": "東洋経済オンライン",
+      "title": "中国が｢雰囲気も成果も想定以上｣と語る米中首脳会談､｢私物化されたG20｣で鮮明になったアメリカの指導力の失墜 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968056?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2026年､マイアミで開かれたG20サミットは､議長国アメリカによる強い私物化や中国偏重が際立ち､多国間協調が揺らぐ異例の展開となりました。日本や新興国の主張も交錯し､世界経済秩序の将来が問われたこ…",
+      "published": "2026/12/22 15:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/2/8/1200w/img_2824e6027b6eb5a5f3b37d7fe47835ab733334.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "永野芽郁『僕の狂ったフェミ彼女』がNetflix1位の痛快…｢そんな子とは思わなかった｣を逆手にとる復帰作で\"1つの違和感\" | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968058?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "7年ぶりの再会で元カノはすっかり\"フェミニスト\"に――Netflix映画『僕の狂ったフェミ彼女』が話題です。主演･永野芽郁が清純派のイメージを覆した本作。そこには興味深い､さまざまな背景や意図を感じ…",
-      "published": "2026/12/21 14:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/2/a/1200w/img_2ac5ee8fd299516d7809e0a10d9d1a55382414.jpg?nextgen=false"
+      "title": "スープジャーでも炊飯器でも！コメ農家直伝｢麴甘酒の作り方と保存法｣砂糖代わりにも使える､毎日の料理での活用術 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966377?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "米麴･ごはん･水の3つだけで手軽に作れる麴甘酒は､自然な甘みと健康効果で注目の発酵食品。スープジャーや炊飯器での作り方から保存方法､料理やドリンクへの活用法までを詳しく紹介します。",
+      "published": "2026/12/22 12:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/2/d/1200w/img_2df9b73b60db501a10b01e0adbab9a66470441.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "なぜM-1王者は色を分け､｢インチキピンク｣は色を揃えたのか…豪快キャプテンとちゃんぴおんずに見る衣装戦略の凄み | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968101?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "漫才師の衣装が話題を集めた『M-1グランプリ2026』決勝戦。言葉やネタだけでなく｢色｣が与える印象が､彼らの魅力や役割を際立たせていました。この\"色を使った印象戦略\"は､実はビジネスマンにも通用す…",
-      "published": "2026/12/21 13:45",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/d/2/1200w/img_d26b727ebe8fc0068accc8c324248239986080.jpg?nextgen=false"
+      "title": "日野自動車と三菱ふそうが統合したトラック大手｢アーチオン｣､足元の販売が想定超 好調の最大要因は？ | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968125?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日野自動車と三菱ふそうトラック・バスが今年4月に設立した持ち株会社ARCHIONは会社計画を超える業績になりそうだ。11月10日に発表した2027年3月期の第2四半期（4～9月）決算は、売上高約1兆…",
+      "published": "2026/12/22 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/c/4/1200w/img_c4473693f19451e559022a6f4035e190126090.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "ワタミが｢脱居酒屋｣最終章へ､MBOで非上場化 サブウェイ拡大とアメリカ展開で狙う\"第2の創業\" | ビジネス | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967937?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "ワタミが､MBOによる株式非公開化で\"脱居酒屋\"戦略の最終章に挑む。宅食やサブウェイの拡大､海外進出など多角化を進める同社は､新たな成長軸を築けるか。",
-      "published": "2026/12/21 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/8/3/1200w/img_8320d470e3f9fc8037c3143f4d708fb9656486.jpg?nextgen=false"
+      "title": "縮小市場で取引額3倍！ プリマハムの若手トップ営業が実践する｢信頼獲得｣の流儀 | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967710?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "縮小傾向にあるハム･ソーセージ市場で､プリマハムの｢香薫｣はなぜ成長を続けているのでしょうか。その裏には､現場営業担当による取引先との地道な信頼構築があります。",
+      "published": "2026/12/22 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/a/3/1200w/img_a347b845f446c509014a13824c45194f700364.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "たった30分の自分の時間さえ消えていく《老親の介護》にぽっかり開いた｢父さんがやっているから大丈夫｣の落とし穴 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966422?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "金曜の夜､親の介護のために実家へ向かう——そんな週末を何度も繰り返していませんか。仕事や子育てと両立しながら､1人で悩みを抱えるあなたへ。これは､突然訪れる介護の現実と､いますぐ始めるべき準備の物語…",
-      "published": "2026/12/21 10:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/d/8/1200w/img_d802e82d3b3b277034b72067303d8c9c425822.jpg?nextgen=false"
-    },
-    {
-      "category": "経済・金融",
-      "source": "東洋経済オンライン",
-      "title": "30歳で突然の｢甲状腺がん｣宣告､手術と放射線治療…絶望の淵から病前より13秒速くNYマラソンを完走したランナーの軌跡 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967768?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "マラソンで栄光をつかんだ矢先に下された､まさかの甲状腺がん宣告。2度の手術と孤独な放射線治療､心身の苦痛と向き合う日々を経て､筆者はどのようにして再び走る力を取り戻したのでしょうか。",
-      "published": "2026/12/21 09:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/0/d/1200w/img_0d507aba0e41ee9557a5ea7cf905532b167583.jpg?nextgen=false"
+      "title": "AI発展のストーリーは順調に進むのか…AIの爆発的進化が仕事や社会にもたらす希望と現実 | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967365?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "AIの進化は日常生活や産業構造を大きく変えつつあります。しかし､カスタマーサポートでのやりとりからも分かるように､その限界も実感されがちです。本記事では､最新著書を手掛かりに､AIが農業･医療･物流…",
+      "published": "2026/12/22 11:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/2/a/1200w/img_2a5b1974a373da338219659520316a1d272355.jpg?nextgen=false"
     }
   ]
 }
