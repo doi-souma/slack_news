@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-23T06:00:15.161254+00:00",
+  "generated_at": "2026-12-24T06:04:27.260500+00:00",
   "articles": [
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「ウマ娘」サービス再開　予告通り2週間でAWSに移行",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
-      "summary": "Cygamesは12月23日、ゲーム「ウマ娘」のサービスを16日ぶりに再開した。不正アクセスに伴い停止した5タイトルのうち2タイトルが復旧。ITmedia NEWSは各タイトルのAWSへの移行状況を確認している。",
-      "published": "2026/12/23 14:33",
+      "title": "「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
+      "summary": "韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。",
+      "published": "2026/12/24 14:40",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "医師の個人情報が漏えい　日本専門医機構の委託先にサイバー攻撃　氏名や住所、パスワードなど流出の可能性",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004333/",
-      "summary": "漏えいした可能性があるのは、氏名、生年月日、性別、住所、電話番号、メールアドレス、医籍登録番号、パスワードなど。",
-      "published": "2026/12/23 14:26",
+      "title": "じゃんぱら、約78万件の個人情報漏えい　一部は口座番号も　委託先の開発環境経由で不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
+      "summary": "一部は本人確認書類の種類と番号、銀行口座名義や口座番号も含む。",
+      "published": "2026/12/24 12:47",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "みずほも「iOS 18未満」の対応終了へ　不正送金対策、3メガそろって「iOS更新」求める",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
-      "summary": "古いiOSの脆弱性を突いてiPhoneを遠隔操作する不正プログラムにより、金融関連アプリから不正出金が行われるリスクが指摘されている。",
-      "published": "2026/12/23 14:16",
+      "title": "競輪の基幹システムに不正アクセス、24日の全レース中止　「競輪公式投票CTC」会員情報流出か",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
+      "summary": "漏えいした可能性があるのは、「KEIRIN.JP」（「競輪公式投票CTC」会員）の顧客情報で、範囲と影響は調査中。",
+      "published": "2026/12/24 12:05",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-      "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
-      "published": "2026/12/23 11:16",
+      "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
+      "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
+      "published": "2026/12/24 12:04",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「不正アクセス受けた」企業13.2％　2年で4ポイントの急増　対策は「ソフト導入」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
-      "summary": "不正アクセスを1回以上受けた企業は7.5社に1社の割合で、大企業では20.1％、産業別で最も高い金融・保険業では21.2％に上ることが、東京商工リサーチの調査で分かった。",
-      "published": "2026/12/23 10:55",
+      "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+      "summary": "氏名や住所、銀行口座情報、購入情報などが含まれる一方、クレジットカード情報は含まれていないという。",
+      "published": "2026/12/24 11:21",
       "image_url": ""
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ロシアとウクライナが攻撃を激化、クリスマス停戦を目前に",
-      "url": "https://www.bbc.com/japanese/articles/c62kkd87n445o?at_medium=RSS&at_campaign=rss",
-      "summary": "ロシアとウクライナの双方が、24日のクリスマス停戦の開始を前に、攻撃を激化させている。ウクライナ当局は22日、首都キーウと南部ザポリッジャがロシアの空爆を受け、少なくとも7人が死亡し、数十人が負傷したと発表。ロシア当局は、同国が占領するクリミア半島の橋にドローン攻撃があったとした。停戦は、12月24日、12月31日、1月6日からの計3回、48時間ずつ実施することになっている。",
-      "published": "2026/12/23 14:23",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg"
+      "title": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
+      "url": "https://www.bbc.com/japanese/articles/cx5yypvjne84o?at_medium=RSS&at_campaign=rss",
+      "summary": "ウクライナとロシアの間で23日午後11時（ウクライナ時間。日本時間24日午前6時）、2日間のクリスマス停戦が始まった。ウクライナ当局によると、直前にロシア軍の集中攻撃があり、24時間で少なくとも16人が死亡、多数が負傷した。",
+      "published": "2026/12/24 12:06",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "トランプ氏、イランへの追加攻撃は当面ないと　イスラエル・アイゼンコット新首相との初会談後に説明",
-      "url": "https://www.bbc.com/japanese/articles/cm8xxe78ekzpo?at_medium=RSS&at_campaign=rss",
-      "summary": "トランプ米大統領とイスラエルのアイゼンコット新首相が22日、初めて会談した。トランプ氏は会談後、イランに対するさらなる軍事行動は当面は計画していないと述べた。",
-      "published": "2026/12/23 13:39",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/384e/live/191d0530-fe7f-11f1-857b-116d6e26972c.jpg"
+      "title": "スペースX、ウクライナでのスターリンク制限を認める　契約違反のドローン使用あったと",
+      "url": "https://www.bbc.com/japanese/articles/cvj66k5r47ggo?at_medium=RSS&at_campaign=rss",
+      "summary": "米宇宙開発企業スペースXは23日、ウクライナで10月、同社の衛星インターネットサービス「スターリンク」の速度制限を課したと発表した。ウクライナが米政府との契約条件に違反したためだとしている。",
+      "published": "2026/12/24 12:20",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "トランプ氏、米赤十字社本部を自身の財団に売却すると発表　ホワイトハウス拡張のためと",
-      "url": "https://www.bbc.com/japanese/articles/ck1ll4zl310qo?at_medium=RSS&at_campaign=rss",
-      "summary": "アメリカのトランプ大統領は22日、米首都ワシントンにある歴史的なアメリカ赤十字社の本部ビルを、自身の図書館財団に売却することで政権が合意したと発表した。売却の主な目的は近隣にあるホワイトハウスの拡張だと説明したが、この取引をめぐっては法的および倫理的な問題が指摘されている。",
-      "published": "2026/12/23 11:44",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
+      "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
+      "url": "https://www.bbc.com/japanese/watch/cq0llp1n0y9po?at_medium=RSS&at_campaign=rss",
+      "summary": "ウクライナとロシアの間で23日午後11時（ウクライナ時間。日本時間24日午前6時）、2日間のクリスマス停戦が始まった。直前のロシアの攻撃では、ウクライナの首都キーウの住宅や幼稚園が被害を受けた。",
+      "published": "2026/12/24 12:52",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "マラドーナさんの医療チーム6人に有罪判決、未必の故意の殺人や過失致死",
-      "url": "https://www.bbc.com/japanese/articles/cm899lqzpkd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "サッカーの伝説的選手で、2020年に60歳で死去したディエゴ・マラドーナさんの医療チーム6人に対し、マラドーナさんの出身国アルゼンチンの裁判所は22日、未必の故意による殺人や過失致死の罪で有罪を言い渡した。",
-      "published": "2026/12/23 11:16",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
+      "title": "紛争、AIの脅威、そして希望が持てるニュースも……激動の2026年を振り返る",
+      "url": "https://www.bbc.com/japanese/watch/c6reezwlgn3po?at_medium=RSS&at_campaign=rss",
+      "summary": "2026年は激動の1年だった。世界は紛争や自然災害、AIの脅威に直面した。一方で、明るいニュースもあった。",
+      "published": "2026/12/24 14:09",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f157/live/0d5b53d0-ff58-11f1-857b-116d6e26972c.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "中国がMERSの感染例を報告、感染源は依然として不明",
-      "url": "https://www.bbc.com/japanese/articles/cq14485m2p12o?at_medium=RSS&at_campaign=rss",
-      "summary": "中国で中東呼吸器症候群（MERS）の感染例が確認され、感染源の特定が急務となっている。中国国内でのMERSの感染確認は10年以上ぶり。中国当局は18日、世界保健機関（WHO）に、検査で3件のMERS感染が確認されたと報告した。うち1件では患者が死亡している。",
-      "published": "2026/12/23 14:15",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg"
+      "title": "クリント・イーストウッドさん死去、96歳　米映画界の巨匠",
+      "url": "https://www.bbc.com/japanese/articles/cmn44ypny1wwo?at_medium=RSS&at_campaign=rss",
+      "summary": "アメリカの俳優で映画監督のクリント・イーストウッドさんが22日死去した。96歳だった。数多くのハリウッドのスターの中でも象徴的な存在だった。",
+      "published": "2026/12/23 17:02",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da9d/live/1fc74ca0-fe80-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "〈撤退ラッシュ？〉日本企業の中国ビジネスは激減しているのか…現場で見た｢去る企業､踏みとどまる企業｣の決定的違い | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968262?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "中国に進出した日本企業は今､大きな転換点を迎えています。過去最多の撤退･拠点閉鎖が進む一方､大手企業は拠点を整理しつつも生き残りを図り､中小企業の明暗も分かれています。中国ビジネスの現状と企業が模索…",
-      "published": "2026/12/23 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/7/2/1200w/img_7266bf5a26953a29d1d5b3e23b3482fc337167.jpg?nextgen=false"
+      "title": "初めての登校日にUFOに誘拐された…4分の3を超える子どもたちに《偽の記憶》を刷りこませた驚くべき\"実験の手口\" | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966931?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "私たちの記憶は驚くほどあやふやで､時に｢偽の記憶｣を簡単につくり出すことが明らかになっています。脳の複雑な仕組みや他者からの情報によって､実際には起きていない出来事さえリアルに記憶されることがあるの…",
+      "published": "2026/12/24 12:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/f/4/1200w/img_f45e9deea638c7fc240049c92abd9afa434508.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "政府は〈楽観的になりがち〉な経済予測､では民間シンクタンクなら当てられるのか？そして注目度高い日銀との優劣は？ | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968069?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "毎年注目を集める経済予測ですが､その的中率に目を向ける機会は意外と少ないものです。政府･民間･日銀､それぞれの予測精度や傾向にはどのような違いがあるのでしょうか。本記事で｢経済予測の通信簿｣として徹…",
-      "published": "2026/12/23 11:30",
+      "title": "《マイナポータルに不正アクセス》デジタル庁\"役所へ行かずに済む社会\"のはずが｢手続きは窓口へ｣…年末の大いなる皮肉 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968416?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "マイナポータルの一部サービスが不正アクセスで停止し､デジタル庁は急ぐ人に｢役所の窓口へ｣と呼びかけました。しかし､年末年始は窓口も閉まるところが多い時期です。\"役所に行かずに済む社会\"は､どこへ行っ…",
+      "published": "2026/12/24 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/3/d/1200w/img_3d96c56b1553f2cd03ad20264d95cba9179701.jpg?nextgen=false"
+    },
+    {
+      "category": "経済・金融",
+      "source": "東洋経済オンライン",
+      "title": "OKY（お前､来てやってみろ）…\"何となく怖い国\"とみなされがちな中国でビジネス最前線に立つ駐在員たちの本音 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968386?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "中国ビジネスの現場は今､急速な変化と混乱に直面しています。名門ゴルフ場の閉鎖から駐在員減少､日中関係悪化の余波､人材確保の難しさまで､最前線で奮闘する駐在員のリアルな声を紹介します。",
+      "published": "2026/12/24 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/d/9/1200w/img_d9669c8137718c589d58819562708b74635023.jpg?nextgen=false"
+    },
+    {
+      "category": "経済・金融",
+      "source": "東洋経済オンライン",
+      "title": "〈自動車失速の陰で…〉中国で店舗倍増のアシックス､世界への足場とするパナソニック､もう単なる工場でも市場でもない | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968266?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "中国市場でのビジネス環境が激変する中､日本企業は中国を再定義し始めています。進化する中国ビジネスの最前線に迫ります。",
+      "published": "2026/12/24 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/d/8/1200w/img_d82655c8a881941c3050ea3d28d4638a877700.jpg?nextgen=false"
+    },
+    {
+      "category": "経済・金融",
+      "source": "東洋経済オンライン",
+      "title": "アメリカより日本のGDP速報の予測精度が劣るのはエコノミストの能力の問題なのか？予測外れのサプライズは政策も左右 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968070?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "経済予測はどこまで当たるのか――長年のデータをもとに熟練エコノミストが徹底検証した｢経済予測の通信簿｣シリーズ。日本とアメリカの四半期GDP速報予測を比較し､予測誤差やその原因､統計の透明性に迫りま…",
+      "published": "2026/12/24 11:30",
       "image_url": "https://tk.ismcdn.jp/mwimgs/d/1/1200w/img_d1636e9e63085848b483a8a2e4712928209686.jpg?nextgen=false"
-    },
-    {
-      "category": "経済・金融",
-      "source": "東洋経済オンライン",
-      "title": "マオタイを振る舞うと支払いを待ってくれる…中国企業の資金繰りを支えてきた｢酒の信用力｣の正体 | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968162?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "中国の高級白酒｢マオタイ酒｣が企業間取引の信頼構築にどう影響するのか､経済学の最新論文が明らかにします。格付けの象徴にとどまらず､酒席での一杯が信用供与に直結する理由とは？酒とコネが織りなす独特のビ…",
-      "published": "2026/12/23 11:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/c/e/1200w/img_cecdaac90625a0339b5f0beac39c1f2d982750.jpg?nextgen=false"
-    },
-    {
-      "category": "経済・金融",
-      "source": "東洋経済オンライン",
-      "title": "実は名作の生みの親…ドストエフスキーに｢罪と罰｣を書かせた､《原稿料前借り》のもたらす強烈な\"2つの副作用\" | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967043?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "お金は｢稼ぐ→貯める→使う｣が正しい順番だと考えていませんか？　実はこの順番こそが人生の豊かさを遠ざけているかもしれません。企業や作家たちの事例をもとに｢先に使う｣ことで得られる驚くべき成長のメカニ…",
-      "published": "2026/12/23 11:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/6/7/1200w/img_676b64ccfb97ac1f2e21941b501143a2196674.jpg?nextgen=false"
-    },
-    {
-      "category": "経済・金融",
-      "source": "東洋経済オンライン",
-      "title": "男子･女子の学生が選んだ｢就職人気企業ランキング｣　《約3万票》を集計してわかった現実 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968303?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "男女別で異なる就職人気ランキング――早期から学生を惹きつける企業には､どんな違いが現れるのでしょうか。",
-      "published": "2026/12/23 10:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/b/5/1200w/img_b5d60bb652d7615c655c02e5f2c9f90284721.jpg?nextgen=false"
     }
   ]
 }
