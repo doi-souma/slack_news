@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-24T06:04:27.260500+00:00",
+  "generated_at": "2026-12-25T05:59:50.213168+00:00",
   "articles": [
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
-      "summary": "韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。",
-      "published": "2026/12/24 14:40",
+      "title": "刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
+      "summary": "最高裁は24日、刑事手続きのデジタル化に向けて開発中の新システムの一部の機能について、利用開始時期を当初予定の令和9年3月から延期すると明らかにした。",
+      "published": "2026/12/25 14:07",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "じゃんぱら、約78万件の個人情報漏えい　一部は口座番号も　委託先の開発環境経由で不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-      "summary": "一部は本人確認書類の種類と番号、銀行口座名義や口座番号も含む。",
-      "published": "2026/12/24 12:47",
+      "title": "なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+      "summary": "約441万件の個人情報が漏えいした、楽天証券への不正アクセス。なぜ本番用データをステージング環境に使ってしまったのか。攻撃者は、外から見えないはずの環境をどう見つけたのか。アイティメディアの動画メディア「TechLIVE」の人気セキュリティ番組『攻撃者の目』で、日本ハッカー協会代表理事の杉浦隆幸氏が語った。",
+      "published": "2026/12/25 13:30",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "競輪の基幹システムに不正アクセス、24日の全レース中止　「競輪公式投票CTC」会員情報流出か",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
-      "summary": "漏えいした可能性があるのは、「KEIRIN.JP」（「競輪公式投票CTC」会員）の顧客情報で、範囲と影響は調査中。",
-      "published": "2026/12/24 12:05",
+      "title": "チューリッヒ生命、個人情報など最大150万件漏えい　解約済みや資料請求者も対象",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
+      "summary": "漏えいしたのは、証券番号、氏名、生年月日、電話番号、住所、メールアドレス、顧客番号、募集人コード、募集人登録番号。",
+      "published": "2026/12/25 13:15",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-      "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
-      "published": "2026/12/24 12:04",
+      "title": "セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+      "summary": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
+      "published": "2026/12/25 12:49",
       "image_url": ""
     },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
-      "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
-      "summary": "氏名や住所、銀行口座情報、購入情報などが含まれる一方、クレジットカード情報は含まれていないという。",
-      "published": "2026/12/24 11:21",
+      "title": "「楽天ペイ」全iOSで一部機能停止　残高の銀行出金など　iOS 26未満はチャージも不可",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/",
+      "summary": "iOS 26未満、iOS 18未満ではさらに制限が加わるため、アップデートを呼び掛けている。",
+      "published": "2026/12/25 11:56",
       "image_url": ""
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
-      "url": "https://www.bbc.com/japanese/articles/cx5yypvjne84o?at_medium=RSS&at_campaign=rss",
-      "summary": "ウクライナとロシアの間で23日午後11時（ウクライナ時間。日本時間24日午前6時）、2日間のクリスマス停戦が始まった。ウクライナ当局によると、直前にロシア軍の集中攻撃があり、24時間で少なくとも16人が死亡、多数が負傷した。",
-      "published": "2026/12/24 12:06",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
+      "title": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
+      "url": "https://www.bbc.com/japanese/articles/cxlyyv7mly36o?at_medium=RSS&at_campaign=rss",
+      "summary": "ウクライナとロシアの間で23日午後11時（ウクライナ時間。日本時間24日午前6時）から、48時間のクリスマス停戦が始まり、両国の大統領は24日、停戦はおおむね維持されていると述べた。散発的な停戦違反はところどころで報告されている。ウクライナと支援各国は、年末年始を通じて停戦を続けるようロシアに呼びかけた。",
+      "published": "2026/12/25 11:07",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a54/live/71ae0bc0-fff8-11f1-8866-3fee12e551b1.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "スペースX、ウクライナでのスターリンク制限を認める　契約違反のドローン使用あったと",
-      "url": "https://www.bbc.com/japanese/articles/cvj66k5r47ggo?at_medium=RSS&at_campaign=rss",
-      "summary": "米宇宙開発企業スペースXは23日、ウクライナで10月、同社の衛星インターネットサービス「スターリンク」の速度制限を課したと発表した。ウクライナが米政府との契約条件に違反したためだとしている。",
-      "published": "2026/12/24 12:20",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg"
+      "title": "【解説】 アメリカがキューバへの軍事行動を計画？　なぜ臆測が広がっているのか",
+      "url": "https://www.bbc.com/japanese/watch/c83vvl4l2w1zo?at_medium=RSS&at_campaign=rss",
+      "summary": "アメリカのドナルド・トランプ政権はかねてから、キューバの共産主義政権を倒すために軍事行動を取る可能性を繰り返し示唆している。その可能性をめぐり議論が高まっている現状で、BBCのアイオニー・ウェルズ北米特派員が理由を解説する。",
+      "published": "2026/12/25 13:28",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
-      "url": "https://www.bbc.com/japanese/watch/cq0llp1n0y9po?at_medium=RSS&at_campaign=rss",
-      "summary": "ウクライナとロシアの間で23日午後11時（ウクライナ時間。日本時間24日午前6時）、2日間のクリスマス停戦が始まった。直前のロシアの攻撃では、ウクライナの首都キーウの住宅や幼稚園が被害を受けた。",
-      "published": "2026/12/24 12:52",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"
+      "title": "メタのスマートグラス、オランダで販売禁止　プライバシー対策が不十分と地裁",
+      "url": "https://www.bbc.com/japanese/articles/c3vgg5qjwd84o?at_medium=RSS&at_campaign=rss",
+      "summary": "オランダ・アムステルダム地方裁判所は24日、米テクノロジー大手メタに対し、オランダでのスマートグラスの販売を直ちに停止するよう命じた。地裁は命令で、メタには「他人のプライバシー保護のために十分な安全対策を取らず、この眼鏡を提供した責任がある」とした。",
+      "published": "2026/12/25 11:46",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "紛争、AIの脅威、そして希望が持てるニュースも……激動の2026年を振り返る",
-      "url": "https://www.bbc.com/japanese/watch/c6reezwlgn3po?at_medium=RSS&at_campaign=rss",
-      "summary": "2026年は激動の1年だった。世界は紛争や自然災害、AIの脅威に直面した。一方で、明るいニュースもあった。",
-      "published": "2026/12/24 14:09",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f157/live/0d5b53d0-ff58-11f1-857b-116d6e26972c.jpg"
+      "title": "葬儀で自爆、少なくとも19人死亡　パキスタン",
+      "url": "https://www.bbc.com/japanese/articles/c6kggr90yd0zo?at_medium=RSS&at_campaign=rss",
+      "summary": "パキスタン北西部で24日、葬儀の最中に自爆とみられる爆発があり、少なくとも19人が死亡、50人以上が負傷した。当局が発表した。",
+      "published": "2026/12/25 12:55",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "クリント・イーストウッドさん死去、96歳　米映画界の巨匠",
-      "url": "https://www.bbc.com/japanese/articles/cmn44ypny1wwo?at_medium=RSS&at_campaign=rss",
-      "summary": "アメリカの俳優で映画監督のクリント・イーストウッドさんが22日死去した。96歳だった。数多くのハリウッドのスターの中でも象徴的な存在だった。",
-      "published": "2026/12/23 17:02",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da9d/live/1fc74ca0-fe80-11f1-83aa-1be806eb3ef7.jpg"
+      "title": "「クリスマス・ツリー」星団の画像　NASAがイブに公開",
+      "url": "https://www.bbc.com/japanese/articles/cw1llg1r1v0no?at_medium=RSS&at_campaign=rss",
+      "summary": "米航空宇宙局（NASA）は24日、地球から約2500光年離れた場所にある、クリスマス・ツリーのような形をした若い星の集まりの画像を公開し、クリスマス気分を盛り上げた。",
+      "published": "2026/12/25 13:01",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "初めての登校日にUFOに誘拐された…4分の3を超える子どもたちに《偽の記憶》を刷りこませた驚くべき\"実験の手口\" | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966931?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "私たちの記憶は驚くほどあやふやで､時に｢偽の記憶｣を簡単につくり出すことが明らかになっています。脳の複雑な仕組みや他者からの情報によって､実際には起きていない出来事さえリアルに記憶されることがあるの…",
-      "published": "2026/12/24 12:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/f/4/1200w/img_f45e9deea638c7fc240049c92abd9afa434508.jpg?nextgen=false"
+      "title": "河合郁人の突然の契約解除に残る疑問…｢コンプラ違反｣は便利な言葉？相次ぐ\"理由非公表\"の処分に抱く違和感の正体 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968590?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "背景を｢コンプライアンス違反｣とのみ説明し､詳細を明かさない処分発表が多くなっています。",
+      "published": "2026/12/25 13:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/f/4/1200w/img_f4ddb24b46fd5ac1fe4d5318f3b0b4f138013.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "《マイナポータルに不正アクセス》デジタル庁\"役所へ行かずに済む社会\"のはずが｢手続きは窓口へ｣…年末の大いなる皮肉 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968416?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "マイナポータルの一部サービスが不正アクセスで停止し､デジタル庁は急ぐ人に｢役所の窓口へ｣と呼びかけました。しかし､年末年始は窓口も閉まるところが多い時期です。\"役所に行かずに済む社会\"は､どこへ行っ…",
-      "published": "2026/12/24 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/3/d/1200w/img_3d96c56b1553f2cd03ad20264d95cba9179701.jpg?nextgen=false"
+      "title": "アメリカと日本の｢カラオケの違い｣が気づかせてくれた《メタバース》の空間には存在しない\"場\"が発するシグナル | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966958?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "テクノロジーの進化と共に､私たちは物理的な｢場所｣から離れ､バーチャル空間での自己表現や社会的つながりを模索しています。リアルな居場所がアイデンティティを形成していた時代から､デジタルなプロフィール…",
+      "published": "2026/12/25 12:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/d/8/1200w/img_d8dc069d13f67c248e8bcd8d33893409439256.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "OKY（お前､来てやってみろ）…\"何となく怖い国\"とみなされがちな中国でビジネス最前線に立つ駐在員たちの本音 | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968386?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "中国ビジネスの現場は今､急速な変化と混乱に直面しています。名門ゴルフ場の閉鎖から駐在員減少､日中関係悪化の余波､人材確保の難しさまで､最前線で奮闘する駐在員のリアルな声を紹介します。",
-      "published": "2026/12/24 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/d/9/1200w/img_d9669c8137718c589d58819562708b74635023.jpg?nextgen=false"
+      "title": "スカイマークわずか7カ月で修正した新中計は｢利益目標ほぼ半減｣…民事再生手続き終結から10年で再び直面する財務圧力 | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968313?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "わずか7カ月での目標修正となった。スカイマークが12月17日に新しい中期経営計画を公表した。最終年度に当たる2030年度の営業利益目標は78億円と、5月に公表した中期経営目標の140億円からほぼ半減…",
+      "published": "2026/12/25 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/3/1/1200w/img_31197bd5fe2f00841dc3c32da4e2a2d1745584.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "〈自動車失速の陰で…〉中国で店舗倍増のアシックス､世界への足場とするパナソニック､もう単なる工場でも市場でもない | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968266?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "中国市場でのビジネス環境が激変する中､日本企業は中国を再定義し始めています。進化する中国ビジネスの最前線に迫ります。",
-      "published": "2026/12/24 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/d/8/1200w/img_d82655c8a881941c3050ea3d28d4638a877700.jpg?nextgen=false"
+      "title": "最も優秀なGDP速報予測のプレイヤーは誰か？シンクタンクの腕には明確な差がある…15機関の四半世紀を一挙採点 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968071?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "政府が発表する経済成長率予測は､本当に信頼できるのでしょうか。過去の誤差や民間機関の成績を検証すると､平均値であるコンセンサス予測がいかに優秀かが浮き彫りになります。予測の裏に潜む真実に迫ります。",
+      "published": "2026/12/25 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/b/e/1200w/img_be3ce685418c6793e34f17453bbd1fc2162229.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "アメリカより日本のGDP速報の予測精度が劣るのはエコノミストの能力の問題なのか？予測外れのサプライズは政策も左右 | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968070?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "経済予測はどこまで当たるのか――長年のデータをもとに熟練エコノミストが徹底検証した｢経済予測の通信簿｣シリーズ。日本とアメリカの四半期GDP速報予測を比較し､予測誤差やその原因､統計の透明性に迫りま…",
-      "published": "2026/12/24 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/d/1/1200w/img_d1636e9e63085848b483a8a2e4712928209686.jpg?nextgen=false"
+      "title": "地方からオフグリッド技術のスタートアップ支援でインフラ改善目指す､日本の未来を変える未上場企業③（山梨県） | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967991?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "日本が抱える人口減少やインフラ維持の限界に､山梨県が挑戦しています。太陽光発電と水素エネルギー､ドローンや遠隔医療など先進技術の社会実装を目指し､自治体がスタートアップと共創。未来の持続可能な集落は…",
+      "published": "2026/12/25 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/a/2/1200w/img_a26741f62a9bfa480985aebc80faf132590455.jpg?nextgen=false"
     }
   ]
 }
