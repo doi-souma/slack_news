@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-25T05:59:50.213168+00:00",
+  "generated_at": "2026-12-26T05:53:19.235328+00:00",
   "articles": [
+    {
+      "category": "AI・テクノロジー",
+      "source": "ITmedia NEWS",
+      "title": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "published": "2026/12/26 09:30",
+      "image_url": ""
+    },
+    {
+      "category": "AI・テクノロジー",
+      "source": "ITmedia NEWS",
+      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "summary": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまう",
+      "published": "2026/12/25 18:00",
+      "image_url": ""
+    },
+    {
+      "category": "AI・テクノロジー",
+      "source": "ITmedia NEWS",
+      "title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
+      "summary": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
+      "published": "2026/12/25 16:24",
+      "image_url": ""
+    },
+    {
+      "category": "AI・テクノロジー",
+      "source": "ITmedia NEWS",
+      "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+      "summary": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。",
+      "published": "2026/12/25 15:35",
+      "image_url": ""
+    },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
@@ -11,49 +47,40 @@
       "image_url": ""
     },
     {
-      "category": "AI・テクノロジー",
-      "source": "ITmedia NEWS",
-      "title": "なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
-      "summary": "約441万件の個人情報が漏えいした、楽天証券への不正アクセス。なぜ本番用データをステージング環境に使ってしまったのか。攻撃者は、外から見えないはずの環境をどう見つけたのか。アイティメディアの動画メディア「TechLIVE」の人気セキュリティ番組『攻撃者の目』で、日本ハッカー協会代表理事の杉浦隆幸氏が語った。",
-      "published": "2026/12/25 13:30",
-      "image_url": ""
-    },
-    {
-      "category": "AI・テクノロジー",
-      "source": "ITmedia NEWS",
-      "title": "チューリッヒ生命、個人情報など最大150万件漏えい　解約済みや資料請求者も対象",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
-      "summary": "漏えいしたのは、証券番号、氏名、生年月日、電話番号、住所、メールアドレス、顧客番号、募集人コード、募集人登録番号。",
-      "published": "2026/12/25 13:15",
-      "image_url": ""
-    },
-    {
-      "category": "AI・テクノロジー",
-      "source": "ITmedia NEWS",
-      "title": "セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
-      "summary": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
-      "published": "2026/12/25 12:49",
-      "image_url": ""
-    },
-    {
-      "category": "AI・テクノロジー",
-      "source": "ITmedia NEWS",
-      "title": "「楽天ペイ」全iOSで一部機能停止　残高の銀行出金など　iOS 26未満はチャージも不可",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/",
-      "summary": "iOS 26未満、iOS 18未満ではさらに制限が加わるため、アップデートを呼び掛けている。",
-      "published": "2026/12/25 11:56",
-      "image_url": ""
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃",
+      "url": "https://www.bbc.com/japanese/articles/cwp88nzy6740o?at_medium=RSS&at_campaign=rss",
+      "summary": "ウクライナとロシアの間で23日に始まった48時間のクリスマス停戦が、25日午後11時1分（日本時間26日午前6時1分）に終了した。ロシアは停戦終了から約1時間後に、ウクライナを弾道ミサイルで攻撃した。ウクライナ当局が明らかにした。",
+      "published": "2026/12/26 11:50",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
     },
     {
       "category": "政治・国際情勢",
       "source": "BBC Japan",
-      "title": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
-      "url": "https://www.bbc.com/japanese/articles/cxlyyv7mly36o?at_medium=RSS&at_campaign=rss",
-      "summary": "ウクライナとロシアの間で23日午後11時（ウクライナ時間。日本時間24日午前6時）から、48時間のクリスマス停戦が始まり、両国の大統領は24日、停戦はおおむね維持されていると述べた。散発的な停戦違反はところどころで報告されている。ウクライナと支援各国は、年末年始を通じて停戦を続けるようロシアに呼びかけた。",
-      "published": "2026/12/25 11:07",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a54/live/71ae0bc0-fff8-11f1-8866-3fee12e551b1.jpg"
+      "title": "ローマ教皇、紛争地の子どもたちのために祈る　クリスマスのメッセージで",
+      "url": "https://www.bbc.com/japanese/articles/c65yyg7dl4n7o?at_medium=RSS&at_campaign=rss",
+      "summary": "キリスト教カトリック教会の教皇レオ14世は25日午前、ヴァチカンの聖ペトロ大聖堂のバルコニーから、クリスマスの朝恒例のメッセージ「ウルビ・エト・オルビ（都市と世界へ）」を発した。その中で教皇は、ガザ、ウクライナ、スーダンの子どもたちの苦しみを強調したほか、イエス・キリストの誕生は「人間性をもって行動する」よう世界に「警鐘」を鳴らすメッセージだと述べた。",
+      "published": "2026/12/26 13:35",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de6b/live/9cae5480-00c3-11f2-ab6a-95fc46bbaeaf.jpg"
+    },
+    {
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "チャールズ英国王、テクノロジーが人間性の光を覆ってはならないと　クリスマスのメッセージ",
+      "url": "https://www.bbc.com/japanese/articles/cvlyyk6rn01wo?at_medium=RSS&at_campaign=rss",
+      "summary": "イギリスで25日午前、国王の恒例のクリスマス・メッセージが放送された。チャールズ国王は、テクノロジーが急速に進化する世界では、人間であることの意味を祝うことが重要だと強調した。",
+      "published": "2026/12/26 13:49",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "中国、「世界経済に大混乱」招くと警告　アメリカの半導体輸出規制法が成立すれば",
+      "url": "https://www.bbc.com/japanese/articles/c62kkxn188wlo?at_medium=RSS&at_campaign=rss",
+      "summary": "中国は25日、米連邦議会で可決された人工知能（AI）半導体の輸出規制強化法案について、法律として成立すれば「国際的なサプライチェーンに大規模な混乱と混沌」をもたらすと警告した。",
+      "published": "2026/12/26 13:36",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
     },
     {
       "category": "政治・国際情勢",
@@ -65,76 +92,49 @@
       "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "メタのスマートグラス、オランダで販売禁止　プライバシー対策が不十分と地裁",
-      "url": "https://www.bbc.com/japanese/articles/c3vgg5qjwd84o?at_medium=RSS&at_campaign=rss",
-      "summary": "オランダ・アムステルダム地方裁判所は24日、米テクノロジー大手メタに対し、オランダでのスマートグラスの販売を直ちに停止するよう命じた。地裁は命令で、メタには「他人のプライバシー保護のために十分な安全対策を取らず、この眼鏡を提供した責任がある」とした。",
-      "published": "2026/12/25 11:46",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "葬儀で自爆、少なくとも19人死亡　パキスタン",
-      "url": "https://www.bbc.com/japanese/articles/c6kggr90yd0zo?at_medium=RSS&at_campaign=rss",
-      "summary": "パキスタン北西部で24日、葬儀の最中に自爆とみられる爆発があり、少なくとも19人が死亡、50人以上が負傷した。当局が発表した。",
-      "published": "2026/12/25 12:55",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "「クリスマス・ツリー」星団の画像　NASAがイブに公開",
-      "url": "https://www.bbc.com/japanese/articles/cw1llg1r1v0no?at_medium=RSS&at_campaign=rss",
-      "summary": "米航空宇宙局（NASA）は24日、地球から約2500光年離れた場所にある、クリスマス・ツリーのような形をした若い星の集まりの画像を公開し、クリスマス気分を盛り上げた。",
-      "published": "2026/12/25 13:01",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
+      "category": "経済・金融",
+      "source": "東洋経済オンライン",
+      "title": "生首が切断された人骨も…稲作への移行で豊かになった弥生時代の人々が､縄文時代よりも激しい｢戦争｣を始めたワケ | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967161?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "縄文時代には珍しかった人と人との争いが､弥生時代に入ると急激に増加した――そこには､生活様式や食料確保手段の劇的な変化が影響しています。なぜ平和な狩猟採集社会から､血で血を洗う戦争の時代へと突入した…",
+      "published": "2026/12/26 14:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/2/3/1200w/img_2367a25d67c3c99f65be108de3f5db03690455.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "河合郁人の突然の契約解除に残る疑問…｢コンプラ違反｣は便利な言葉？相次ぐ\"理由非公表\"の処分に抱く違和感の正体 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968590?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "背景を｢コンプライアンス違反｣とのみ説明し､詳細を明かさない処分発表が多くなっています。",
-      "published": "2026/12/25 13:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/f/4/1200w/img_f4ddb24b46fd5ac1fe4d5318f3b0b4f138013.jpg?nextgen=false"
+      "title": "生霊となって思い人の恋人や妻に取り憑く､愛に生きた7歳年上の女性の悲劇…『源氏物語』主人公より残酷な人物の正体 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966523?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "光源氏への愛執のあまり生霊となり､恋人や妻の命まで奪ってしまう六条御息所。彼女をそこまで追い詰めたのは､冷たい光源氏だけではありませんでした。もっと残酷だったのは誰か。その意外な答えとは――。",
+      "published": "2026/12/26 13:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/8/5/1200w/img_856b91fe21ed3d185f83e038e567490e575715.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "アメリカと日本の｢カラオケの違い｣が気づかせてくれた《メタバース》の空間には存在しない\"場\"が発するシグナル | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966958?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "テクノロジーの進化と共に､私たちは物理的な｢場所｣から離れ､バーチャル空間での自己表現や社会的つながりを模索しています。リアルな居場所がアイデンティティを形成していた時代から､デジタルなプロフィール…",
-      "published": "2026/12/25 12:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/d/8/1200w/img_d8dc069d13f67c248e8bcd8d33893409439256.jpg?nextgen=false"
+      "title": "今の米中関係は内政で窮地のトップ2人が生んだ｢つかの間の凪｣､嵐にいつ変わるかわからない | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968218?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "「よかったら夕食を一緒にどうですか、と私が（中国の習近平国家主席に）聞いたんだ。滞在が続いた後だから、もう帰りますとおっしゃると思っていた。……ところが、いえいえ、残りましょうと言ってくれたんだ」米…",
+      "published": "2026/12/26 12:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/a/3/1200w/img_a32945288c709d6fb85265dc6821630568638.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "スカイマークわずか7カ月で修正した新中計は｢利益目標ほぼ半減｣…民事再生手続き終結から10年で再び直面する財務圧力 | ビジネス | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968313?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "わずか7カ月での目標修正となった。スカイマークが12月17日に新しい中期経営計画を公表した。最終年度に当たる2030年度の営業利益目標は78億円と、5月に公表した中期経営目標の140億円からほぼ半減…",
-      "published": "2026/12/25 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/3/1/1200w/img_31197bd5fe2f00841dc3c32da4e2a2d1745584.jpg?nextgen=false"
+      "title": "｢豚汁の塩分が気になる…｣なら必見！食事の自由度が増す｢ナトカリ比｣具材はゴボウやブロッコリーがベストアンサー | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968207?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "小田真規子さんの著書『まいにち豚汁 冷蔵庫の野菜といつもの調味料で無限のレシピ』が注目を集めています。｢豚汁は塩分が多いのでは？｣と気になる方も､野菜選びやみその種類を工夫すれば健康的に楽しめます。",
+      "published": "2026/12/26 12:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/8/6/1200w/img_8610ee767d75d685e3727fc26592b222754720.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "最も優秀なGDP速報予測のプレイヤーは誰か？シンクタンクの腕には明確な差がある…15機関の四半世紀を一挙採点 | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968071?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "政府が発表する経済成長率予測は､本当に信頼できるのでしょうか。過去の誤差や民間機関の成績を検証すると､平均値であるコンセンサス予測がいかに優秀かが浮き彫りになります。予測の裏に潜む真実に迫ります。",
-      "published": "2026/12/25 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/b/e/1200w/img_be3ce685418c6793e34f17453bbd1fc2162229.jpg?nextgen=false"
-    },
-    {
-      "category": "経済・金融",
-      "source": "東洋経済オンライン",
-      "title": "地方からオフグリッド技術のスタートアップ支援でインフラ改善目指す､日本の未来を変える未上場企業③（山梨県） | ビジネス | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967991?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "日本が抱える人口減少やインフラ維持の限界に､山梨県が挑戦しています。太陽光発電と水素エネルギー､ドローンや遠隔医療など先進技術の社会実装を目指し､自治体がスタートアップと共創。未来の持続可能な集落は…",
-      "published": "2026/12/25 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/a/2/1200w/img_a26741f62a9bfa480985aebc80faf132590455.jpg?nextgen=false"
+      "title": "嫌われるスマートグラス､プライバシー侵害懸念から世界各地で規制措置がスタート…日本はどうなる？ | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968657?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "先端技術が私たちの日常に溶け込む一方で､プライバシーや悪用のリスクが急速に浮き彫りになっています。",
+      "published": "2026/12/26 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/1/e/1200w/img_1ee5e187c93ec25e94e72fbd9128cad7304938.jpg?nextgen=false"
     }
   ]
 }
