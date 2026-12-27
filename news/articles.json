@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-26T05:53:19.235328+00:00",
+  "generated_at": "2026-12-27T05:45:23.809655+00:00",
   "articles": [
+    {
+      "category": "AI・テクノロジー",
+      "source": "ITmedia NEWS",
+      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職",
+      "published": "2026/12/27 12:00",
+      "image_url": ""
+    },
+    {
+      "category": "AI・テクノロジー",
+      "source": "ITmedia NEWS",
+      "title": "AIに丸投げ……で失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "published": "2026/12/27 09:30",
+      "image_url": ""
+    },
+    {
+      "category": "AI・テクノロジー",
+      "source": "ITmedia NEWS",
+      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+      "summary": "炎天下の草取りを減らしたい。そんな思いから仲間と自作した水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞した。市販ラジコンでの試作から、モーターの故障を経て自動走行型に至るまでを発案者に聞いた。",
+      "published": "2026/12/26 16:22",
+      "image_url": ""
+    },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
@@ -17,33 +44,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
       "summary": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまう",
       "published": "2026/12/25 18:00",
-      "image_url": ""
-    },
-    {
-      "category": "AI・テクノロジー",
-      "source": "ITmedia NEWS",
-      "title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
-      "summary": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
-      "published": "2026/12/25 16:24",
-      "image_url": ""
-    },
-    {
-      "category": "AI・テクノロジー",
-      "source": "ITmedia NEWS",
-      "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
-      "summary": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。",
-      "published": "2026/12/25 15:35",
-      "image_url": ""
-    },
-    {
-      "category": "AI・テクノロジー",
-      "source": "ITmedia NEWS",
-      "title": "刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
-      "summary": "最高裁は24日、刑事手続きのデジタル化に向けて開発中の新システムの一部の機能について、利用開始時期を当初予定の令和9年3月から延期すると明らかにした。",
-      "published": "2026/12/25 14:07",
       "image_url": ""
     },
     {
@@ -94,47 +94,47 @@
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "生首が切断された人骨も…稲作への移行で豊かになった弥生時代の人々が､縄文時代よりも激しい｢戦争｣を始めたワケ | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967161?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "縄文時代には珍しかった人と人との争いが､弥生時代に入ると急激に増加した――そこには､生活様式や食料確保手段の劇的な変化が影響しています。なぜ平和な狩猟採集社会から､血で血を洗う戦争の時代へと突入した…",
-      "published": "2026/12/26 14:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/2/3/1200w/img_2367a25d67c3c99f65be108de3f5db03690455.jpg?nextgen=false"
+      "title": "時間をとられる割に成果が少なすぎる｢会議｣というシステムがもたらす負の効果とは。組織の生産性を削ぐ理由を考える | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968209?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "週休3日制を導入する際に､どうやって労働時間を削減しつつ生産性を維持するのか。多忙な現場に蔓延する｢会議の多さ｣こそが､成果の最大の障壁であるとの指摘も。果たして､無駄な会議を減らすことで､働き方は…",
+      "published": "2026/12/27 14:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/5/9/1200w/img_59135f6cf8b6a9f343190e1db7f5c12f166874.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "生霊となって思い人の恋人や妻に取り憑く､愛に生きた7歳年上の女性の悲劇…『源氏物語』主人公より残酷な人物の正体 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966523?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "光源氏への愛執のあまり生霊となり､恋人や妻の命まで奪ってしまう六条御息所。彼女をそこまで追い詰めたのは､冷たい光源氏だけではありませんでした。もっと残酷だったのは誰か。その意外な答えとは――。",
-      "published": "2026/12/26 13:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/8/5/1200w/img_856b91fe21ed3d185f83e038e567490e575715.jpg?nextgen=false"
+      "title": "グレアム､バフェット､マンガーが遺した遺産　バリュー投資家が自らの投資法に絶対の自信を持つ理由とは | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968277?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "企業価値評価の権威ダモダラン教授による､バリュー投資の歴史と魅力の理由。その流れを体現したウォーレン･バフェットの伝説的な手法は､揺るぎない自信と驚異的なリターンをもたらしました。バリュー投資の原点…",
+      "published": "2026/12/27 13:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/3/7/1200w/img_37556ad5bf844d0b5ca056fe23363eae66360.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "今の米中関係は内政で窮地のトップ2人が生んだ｢つかの間の凪｣､嵐にいつ変わるかわからない | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968218?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "「よかったら夕食を一緒にどうですか、と私が（中国の習近平国家主席に）聞いたんだ。滞在が続いた後だから、もう帰りますとおっしゃると思っていた。……ところが、いえいえ、残りましょうと言ってくれたんだ」米…",
-      "published": "2026/12/26 12:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/a/3/1200w/img_a32945288c709d6fb85265dc6821630568638.jpg?nextgen=false"
+      "title": "【経済倶楽部･講演録動画】元日本銀行理事の早川英男氏｢2027年の経済展望-『金利ある世界』の行方-｣ | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967694?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "元日本銀行理事の早川英男氏が、2027年の経済展望と「金利のある世界」の行方をテーマに講演しました。日本のデフレからインフレへの転換、世界経済の動向、日銀の金融政策を分析。金利上昇が企業や家計に与え…",
+      "published": "2026/12/27 12:10",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/4/0/1200w/img_408ff87b1a6228e3c3b25df08d0cce53159276.png?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "｢豚汁の塩分が気になる…｣なら必見！食事の自由度が増す｢ナトカリ比｣具材はゴボウやブロッコリーがベストアンサー | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968207?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "小田真規子さんの著書『まいにち豚汁 冷蔵庫の野菜といつもの調味料で無限のレシピ』が注目を集めています。｢豚汁は塩分が多いのでは？｣と気になる方も､野菜選びやみその種類を工夫すれば健康的に楽しめます。",
-      "published": "2026/12/26 12:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/8/6/1200w/img_8610ee767d75d685e3727fc26592b222754720.jpg?nextgen=false"
+      "title": "2027年のの金価格予想　来年4800ドル？【池水雄一氏が解説】 | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968668?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "【出演者】池水 雄一（いけみず・ゆういち）日本貴金属マーケット協会代表理事・貴金属スペシャリスト1962年生まれ兵庫県出身。1986年上智大学外国語学部英語学科卒業後、住友商事株式会社入社、そ…",
+      "published": "2026/12/27 12:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/2/0/1200w/img_2048e9d1ca2511566817856f91d48012100316.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "嫌われるスマートグラス､プライバシー侵害懸念から世界各地で規制措置がスタート…日本はどうなる？ | 政治・経済・投資 | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968657?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "先端技術が私たちの日常に溶け込む一方で､プライバシーや悪用のリスクが急速に浮き彫りになっています。",
-      "published": "2026/12/26 11:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/1/e/1200w/img_1ee5e187c93ec25e94e72fbd9128cad7304938.jpg?nextgen=false"
+      "title": "｢欲しがりません勝つまでは｣作者は東京･麻布の国民学校5年生の少女だった…軍国主義を煽った新聞キャンペーンの全容 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967052?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "戦時下の日本､新聞は標語や歌､イベントで国民の心を巧みに動員しました。朝日新聞取材班が明かす､報道と世論が一体化した危うい時代の実態に迫ります。",
+      "published": "2026/12/27 12:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/2/9/1200w/img_2942bc412271a969c0124919b8b5f747420463.jpg?nextgen=false"
     }
   ]
 }
