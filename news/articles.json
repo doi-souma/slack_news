@@ -1,6 +1,15 @@
 {
-  "generated_at": "2027-01-01T06:55:33.757624+00:00",
+  "generated_at": "2027-01-02T06:15:19.728043+00:00",
   "articles": [
+    {
+      "category": "AI・テクノロジー",
+      "source": "ITmedia NEWS",
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案　「東大野球部」学生アナリスト組織運営の工夫",
+      "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+      "summary": "東京六大学野球で長く最下位に甘んじている、東京大学野球部。首脳陣や選手たちとは別に、2020年からアナリスト組織を立ち上げ、AIなどを駆使しながらデータ分析や戦略の立案を行っている。2027年度のチームから新設された役職「チーフアナリスト」に就いた、3年生の榎 祥吾さんに組織運営の裏側を聞いた。",
+      "published": "2027/01/02 08:00",
+      "image_url": ""
+    },
     {
       "category": "AI・テクノロジー",
       "source": "ITmedia NEWS",
@@ -38,13 +47,40 @@
       "image_url": ""
     },
     {
-      "category": "AI・テクノロジー",
-      "source": "ITmedia NEWS",
-      "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」　原因はサイト側の実装　独大学が調査",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
-      "summary": "ドイツのルール大学ボーフムなどに所属する研究者らが発表した論文「The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web」は、公開されているサイトのパスキーの普及状況と安全性を調査した研究報告だ。",
-      "published": "2026/12/30 12:00",
-      "image_url": ""
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "米・イスラエル、イラン攻撃を再開　核施設が標的とイラン報道",
+      "url": "https://www.bbc.com/japanese/articles/cmx22exqp2wvo?at_medium=RSS&at_campaign=rss",
+      "summary": "アメリカとイスラエルが1日、イランへの攻撃を再開した。イラン・メディアが現地時間2日未明、北東部マシュハドで3回の爆発があったと伝えた後、首都テヘランと中部イスファハンでも爆発の報告があった。トランプ米大統領は1日、アメリカが「ミサイルと航空機とドローン攻撃」をイランに対して実施したとソーシャルメディアで発表。イスラエル国防軍（IDF）は声明で、アメリカとの共同作戦を実施したと発表した。イランは、",
+      "published": "2027/01/02 12:54",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6a4/live/47a99480-0646-11f2-ab06-e103654200b9.jpg"
+    },
+    {
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "キューバ、アメリカが攻撃したドローンは「防衛」用と主張　米当局は脅威と評価",
+      "url": "https://www.bbc.com/japanese/articles/cw4ggr70jne9o?at_medium=RSS&at_campaign=rss",
+      "summary": "キューバ政府は1日、アメリカに昨年12月28日に攻撃された軍事施設で製造された空中・海上ドローンは、「防衛」目的のみを意図したものだったと主張し、自国のドローン計画を擁護した。一方、アメリカの情報当局者は、キューバのドローン計画の詳細を示し、キューバのドローンがアメリカにとって脅威になり得ると警告する文書を公開した。",
+      "published": "2027/01/02 14:03",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
+    },
+    {
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "イスラエル軍の攻撃でパレスチナ人20人が死亡、ガザ地区の医療関係者らが証言",
+      "url": "https://www.bbc.com/japanese/articles/cmy88d56l768o?at_medium=RSS&at_campaign=rss",
+      "summary": "パレスチナ・ガザ地区の医療関係者によると、新年が明けて間もなく、ガザ地区でイスラエル軍の空爆と砲撃によりパレスチナ人20人が殺害された。",
+      "published": "2027/01/02 12:31",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+    },
+    {
+      "category": "政治・国際情勢",
+      "source": "BBC Japan",
+      "title": "ウクライナとロシアの年末年始の停戦終了、この期間のロシアの攻撃で6人死亡とウクライナ政府",
+      "url": "https://www.bbc.com/japanese/articles/c6p9928jgn41o?at_medium=RSS&at_campaign=rss",
+      "summary": "ウクライナとロシアの間で昨年12月30日に始まった48時間の停戦が、1日午後11時1分（日本時間2日午前6時1分）に終了した。双方とも相手側が停戦協定に数千回違反したと非難し合ったが、大規模な空爆は報告されなかった。",
+      "published": "2027/01/02 12:09",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg"
     },
     {
       "category": "政治・国際情勢",
@@ -56,85 +92,49 @@
       "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0e2/live/5fde79d0-058d-11f2-a436-3fab1bbd7ef8.jpg"
     },
     {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "花火、ドローン、鐘の音……2027年迎えたお祝い",
-      "url": "https://www.bbc.com/japanese/watch/cklyy1ez9qg6o?at_medium=RSS&at_campaign=rss",
-      "summary": "アジア、中東、アフリカ、ヨーロッパの広範囲で、新年の祝賀行事が盛大に行われ、夜空には巨大な花火やドローンが打ち上げられた。",
-      "published": "2027/01/01 13:35",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "ロシアとウクライナ、さらに捕虜交換　一時停戦はおおむね維持",
-      "url": "https://www.bbc.com/japanese/articles/c6y88elyj54lo?at_medium=RSS&at_campaign=rss",
-      "summary": "ロシアとウクライナは12月31日、前日に続き捕虜700人の交換を実施した。ウクライナ時間30日午後11時（日本時間31日午前6時）過ぎに始まった2度目の48時間停戦は、お互いに小規模な違反を報告しているものの、おおむね維持されている。",
-      "published": "2027/01/01 12:42",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a1f/live/84f0d610-0582-11f2-a92a-09596270a234.jpg"
-    },
-    {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "イギリス、2009年1月1日以降に生まれた人へのたばこ販売禁止　「無煙世代」の実現目指す",
-      "url": "https://www.bbc.com/japanese/articles/crgqqvxx0w82o?at_medium=RSS&at_campaign=rss",
-      "summary": "イギリスで1日、2009年1月1日以降に生まれた人へのたばこ製品の販売を禁止する新法が施行された。今年1月1日以降に18歳になる子どもは今後終生、たばこを合法的に買えなくなる。電子たばこは禁止されない。",
-      "published": "2027/01/01 14:55",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "category": "政治・国際情勢",
-      "source": "BBC Japan",
-      "title": "トランプ氏、カナダ車への関税引き上げると発表　貿易戦争が激化か",
-      "url": "https://www.bbc.com/japanese/articles/c9m22x2edx1do?at_medium=RSS&at_campaign=rss",
-      "summary": "アメリカのドナルド・トランプ大統領は2026年12月31日、カナダ製自動車に対する関税を25％から35％に引き上げる大統領布告に署名した。この布告は1週間後に発効する予定で、両国間の貿易戦争がさらに激化すると予想される。",
-      "published": "2027/01/01 14:49",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+      "category": "経済・金融",
+      "source": "東洋経済オンライン",
+      "title": "今を遡ること1900年前にも起きていた《異常気象》…大雨が古代日本にもたらした｢社会変化｣と｢切実な信仰心｣とは | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967167?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2世紀､日本列島は異常気象と社会変動の波に揺れていました。大和､北部九州､吉備､出雲――各地が独自の経済圏と王権を形成しつつ､農業や交易､青銅器祭祀の変容を経て巨大墳丘墓の造営が始まります。なぜこの…",
+      "published": "2027/01/02 12:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/3/1/1200w/img_31403c8ce2019a1affafeb190b881cd6449460.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "｢格付けチェック！｣がより楽しめる盆栽の目利き術 プロは\"鉢\"で価値を見る！時代劇でも間違い多発の《鉢の教養》 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968233?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "正月恒例の｢芸能人格付けチェック！｣でも出題されることのある盆栽。その評価には､樹だけでなく｢鉢｣との絶妙な相性が大きく影響します。歴史ある中国製や国内の名陶の鉢､そして組み合わせによる芸術的価値と…",
-      "published": "2027/01/01 12:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/0/4/1200w/img_04892d1c2542c7ca46a9d1c37874df1f307561.jpg?nextgen=false"
+      "title": "地元に｢すり寄る｣データセンター業界､住民からの反発を受けて外観変更や影響軽減に力点 | 政治・経済・投資 | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968768?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "2026年の米中間選挙を機に､データセンター業界は地域社会からの反発という新たな壁に直面しています。",
+      "published": "2027/01/02 11:30",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/8/5/1200w/img_853828e46d599d01952e37302478b204562655.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "｢相手に興味がなかった｣｢仕事内容よく知らない｣…980社･33.8万人の行動データから見えた｟ダメ社員｠卒業の習慣 | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967858?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "｢なぜエース社員は周囲から抜きん出た成果を上げられるのか？｣——その疑問を､980社･33.8万人の行動データをもとにリクエスト株式会社の甲畑智康氏が徹底解明します。エース社員に共通する習慣と､仕事…",
-      "published": "2027/01/01 11:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/f/0/1200w/img_f09e498bb2398fcc9a6aae756731b787193038.jpg?nextgen=false"
+      "title": "部下の提出が｟締め切りギリギリ｠…｢前にも言った｣｢どうしたら｣と悩まない\"エース上司\"の行動習慣 | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967859?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "成果を認められる\"エース社員\"には､どんな行動習慣があるのでしょうか？約34万人分の膨大なデータから見えてきた､知られざる成功パターン。やり直しの仕事や部下とのやりとりを通じ､あなたはどんな成長のヒ…",
+      "published": "2027/01/02 11:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/4/8/1200w/img_48961a47d79eb79f9309c5365d85b793169539.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "髙嶋ちさ子父･弘之さん（92歳）ダウン症の長女と囲む食卓…《週1でケンタ･脂身大好き》でも､｢週5出勤｣で超元気なワケ（再配信） | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967671?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "ヴァイオリニスト･髙嶋ちさ子さんの父で､92歳の音楽プロデューサー･髙嶋弘之さんは糖尿病と向き合いながらも､｢ストレスをかけない食事｣でイキイキと暮らしています。92歳にしてCDデビューも果たした､…",
-      "published": "2027/01/01 10:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/0/c/1200w/img_0c9c25b4241ff943748291ccc45a0612514255.jpg?nextgen=false"
+      "title": "｢施設に入った母は二度と帰らなかった｣ 残された姉弟が直面した\"苦い記憶\"と､壮絶な《親の死後の片付け》（再配信） | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967687?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "親が施設に入ると､多くの場合はもう自宅へ戻らない——。そうなった後に残された家の片付けには､思い出や家族の複雑な事情が絡み､心の整理も一筋縄ではいきません。",
+      "published": "2027/01/02 10:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/8/a/1200w/img_8a27912eb313511248dbc1974c9350b5757030.jpg?nextgen=false"
     },
     {
       "category": "経済・金融",
       "source": "東洋経済オンライン",
-      "title": "認知症を引き起こす｢ペットボトル飲料｣のリスク…亡くなった人の脳から｢クレヨン1本分｣の微小プラスチックが検出された（再配信） | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967663?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "ペットボトルや日常のプラスチック製品が､実は脳に微粒子として蓄積し､認知症リスクにも関わる――そんな驚きの研究結果が明らかになりました。気付かぬうちに脳内に溜まるナノプラスチックの影響と､今すぐ始め…",
-      "published": "2027/01/01 10:00",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/4/a/1200w/img_4ac4edf290220a07fc0eb9b52d7d71e0173010.jpg?nextgen=false"
-    },
-    {
-      "category": "経済・金融",
-      "source": "東洋経済オンライン",
-      "title": "36歳の医師が5年間ひきこもり､エリート一家はバラバラになった〜城山真一『月曜のこない部屋』第1話全公開（2） | ライフ | 東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968031?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "summary": "ひきこもりは本人だけが悪いのか――。勤務医だった息子が突然5年間も部屋にこもるようになり､家族もバラバラになっていった。母は誰にも相談できず悩み続けるが､支援施設の提案にどんな決断を下すのか。胸に響…",
-      "published": "2027/01/01 09:30",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/c/b/1200w/img_cb069eb09c7dee561411a8f36100cfb1635120.jpg?nextgen=false"
+      "title": "廃墟だらけの｢ラピュタの島｣はかつて年間10万人が訪れた《リゾート地》だった…なぜ衰退し､再び人気になったのか（再配信） | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967666?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "summary": "かつて軍事要塞だった友ヶ島は､リゾート地として栄えた歴史もあります。多彩な歴史を刻んできたこの無人島が､なぜ人々を惹きつけ続けるのでしょうか。",
+      "published": "2027/01/02 10:00",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/6/9/1200w/img_69e1a11d20c2dd56f5cfa41489be8ca6964225.jpg?nextgen=false"
     }
   ]
 }
